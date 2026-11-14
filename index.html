@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Made by src/build.py from src/page.html and src/strings.py: edit those, not this file. -->
 <title>Castflow – play your videos on your Mac or your TV</title>
-<meta name="description" content="Castflow plays MKV, 4K, HDR and 5.1 on your Mac and sends them to Chromecast or Apple TV. It can also make Chinese and English subtitles for any film, on your Mac.">
+<meta name="description" content="Castflow plays MKV, 4K, HDR and 5.1 on your Mac and sends them to Chromecast or Apple TV. It can also make subtitles for a film that has none, on your Mac.">
 <meta name="theme-color" content="#15122B">
 <meta property="og:title" content="Castflow">
-<meta property="og:description" content="Castflow plays MKV, 4K, HDR and 5.1 on your Mac and sends them to Chromecast or Apple TV. It can also make Chinese and English subtitles for any film, on your Mac.">
+<meta property="og:description" content="Castflow plays MKV, 4K, HDR and 5.1 on your Mac and sends them to Chromecast or Apple TV. It can also make subtitles for a film that has none, on your Mac.">
 <meta property="og:image" content="https://drawohua.github.io/castflow/img/og.jpg">
 <link rel="alternate" hreflang="en" href="https://drawohua.github.io/castflow/">
 <link rel="alternate" hreflang="zh-Hant" href="https://drawohua.github.io/castflow/zh/">
@@ -38,7 +38,7 @@
   <div class="wrap hero-in">
     <div>
       <h1 class="cue">Your videos, on the big screen.</h1>
-      <p class="lede">Castflow plays the videos on your Mac, <b>MKV, 4K, HDR and 5.1 sound</b> included, right here or on your <b>Chromecast</b> or <b>Apple TV</b>. It can also make <b>Chinese and English subtitles</b> for any film, on your Mac.</p>
+      <p class="lede">Castflow plays the videos on your Mac, <b>MKV, 4K, HDR and 5.1 sound</b> included, right here or on your <b>Chromecast</b> or <b>Apple TV</b>. A film with no subtitles? It can <b>make them for you</b>, on your Mac.</p>
       <div class="cta">
         <a class="store-badge" href="https://apps.apple.com/app/id6823795060" rel="noopener"><img src="img/badges/mac-app-store-en-us-black.svg" alt="Download on the Mac App Store" height="54"></a>
         <a class="btn btn-line" href="#tv">See what it plays</a>
@@ -71,7 +71,6 @@
       <div class="tv-bar">Subtitles
         <div class="track" role="group" aria-label="Subtitle track">
           <button type="button" data-mode="own" aria-pressed="true">English</button>
-          <button type="button" data-mode="ai" aria-pressed="false">AI: Chinese + English</button>
           <button type="button" data-mode="off" aria-pressed="false">Off</button>
         </div>
       </div>
@@ -96,12 +95,12 @@
   <section class="block" id="subtitles">
     <div class="two">
       <div>
-        <h2>Chinese and English subtitles for any film</h2>
-        <p class="sub">Choose AI Subtitles and keep watching. When they’re ready, the new track turns on by itself, with Chinese above English.</p>
-        <ul class="sources"><li><span class="from">A film with English subtitles</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">Chinese + English</span></li><li><span class="from">A Korean, Japanese or French film with no subtitles at all</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">It listens, then writes Chinese + English</span></li></ul>
-        <ul class="facts"><li>Made on your Mac. Nothing is uploaded and there’s no account.</li><li>Names stay the same from one episode to the next.</li><li>Written the way Hong Kong cinema subtitles are, in Traditional Chinese.</li><li>Or English only, for a film in another language.</li></ul>
+        <h2>Subtitles for films that have none</h2>
+        <p class="sub">Choose AI Subtitles and keep watching. Castflow listens to the dialogue and writes English subtitles, and when they’re ready the new track turns on by itself.</p>
+        <ul class="sources"><li><span class="from">A Korean, Japanese or French film with no subtitles</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">English subtitles</span></li><li><span class="from">A film with English subtitles</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">Chinese and English too, if you like</span></li></ul>
+        <ul class="facts"><li>Made on your Mac. Nothing is uploaded and there’s no account.</li><li>Names stay the same from one episode to the next.</li><li>Keep watching while it works: it shows how long is left.</li></ul>
       </div>
-      <figure class="shot"><img src="img/window-ai.jpg" alt="Castflow playing The Long Coast with AI subtitles, Chinese above English" width="1400" height="1418" loading="lazy">
+      <figure class="shot"><img src="img/window-ai.jpg" alt="Castflow playing The Long Coast with AI subtitles" width="1400" height="1418" loading="lazy">
         <figcaption>Needs 8 GB of memory and a one-time 3.1 GB download.</figcaption></figure>
     </div>
   </section>

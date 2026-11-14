@@ -52,6 +52,8 @@ def page(code):
                      f'<span>{t["name"]}</span></summary><div class="lang-menu">{links}</div></details>')
     v["badge"] = (f'<a class="store-badge" href="{STORE}" rel="noopener"><img src="{up}img/badges/mac-app-store-{t["badge"]}-black.svg" '
                   f'alt="{t["badge_alt"]}" height="54"></a>')
+    v["ai_button"] = ('          <button type="button" data-mode="ai" aria-pressed="false">' + t["track_ai"] + '</button>\n'
+                      if t.get("ai_track", True) else "")
     v["cues"] = attr(json.dumps({"own": t["cues"], "ai": t["ai_cues"]}, ensure_ascii=False))
     v["route_json"] = attr(json.dumps({"asIs": t["as_is"], "convert": t["convert"], "rules": t["rules"]}, ensure_ascii=False))
     v["files"] = "".join(f'<label><input type="radio" name="file" value="{a}"{" checked" if i == 0 else ""}><span>{b}<small>{c}</small></span></label>'

@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Made by src/build.py from src/page.html and src/strings.py: edit those, not this file. -->
 <title>Castflow – assista aos seus vídeos no Mac ou na TV</title>
-<meta name="description" content="O Castflow reproduz MKV, 4K, HDR e 5.1 no seu Mac e envia para o Chromecast ou a Apple TV. Ele também cria legendas em chinês e inglês para qualquer filme, no seu Mac.">
+<meta name="description" content="O Castflow reproduz MKV, 4K, HDR e 5.1 no seu Mac e envia para o Chromecast ou a Apple TV. Se um filme não tem legendas, ele também pode criá-las no seu Mac.">
 <meta name="theme-color" content="#15122B">
 <meta property="og:title" content="Castflow">
-<meta property="og:description" content="O Castflow reproduz MKV, 4K, HDR e 5.1 no seu Mac e envia para o Chromecast ou a Apple TV. Ele também cria legendas em chinês e inglês para qualquer filme, no seu Mac.">
+<meta property="og:description" content="O Castflow reproduz MKV, 4K, HDR e 5.1 no seu Mac e envia para o Chromecast ou a Apple TV. Se um filme não tem legendas, ele também pode criá-las no seu Mac.">
 <meta property="og:image" content="https://drawohua.github.io/castflow/img/og.jpg">
 <link rel="alternate" hreflang="en" href="https://drawohua.github.io/castflow/">
 <link rel="alternate" hreflang="zh-Hant" href="https://drawohua.github.io/castflow/zh/">
@@ -38,7 +38,7 @@
   <div class="wrap hero-in">
     <div>
       <h1 class="cue">Seus vídeos, na tela grande.</h1>
-      <p class="lede">O Castflow reproduz os vídeos do seu Mac, incluindo <b>MKV, 4K, HDR e som 5.1</b>, aqui mesmo ou no seu <b>Chromecast</b> ou <b>Apple TV</b>. Ele também cria <b>legendas em chinês e inglês</b> para qualquer filme, no seu Mac.</p>
+      <p class="lede">O Castflow reproduz os vídeos do seu Mac, incluindo <b>MKV, 4K, HDR e som 5.1</b>, aqui mesmo ou no seu <b>Chromecast</b> ou <b>Apple TV</b>. Um filme sem legendas? Ele também pode <b>criá-las</b>, no seu Mac.</p>
       <div class="cta">
         <a class="store-badge" href="https://apps.apple.com/app/id6823795060" rel="noopener"><img src="../img/badges/mac-app-store-pt-br-black.svg" alt="Baixar na Mac App Store" height="54"></a>
         <a class="btn btn-line" href="#tv">Ver o que ele reproduz</a>
@@ -71,7 +71,6 @@
       <div class="tv-bar">Legendas
         <div class="track" role="group" aria-label="Faixa de legendas">
           <button type="button" data-mode="own" aria-pressed="true">Português</button>
-          <button type="button" data-mode="ai" aria-pressed="false">IA: chinês + inglês</button>
           <button type="button" data-mode="off" aria-pressed="false">Desligar</button>
         </div>
       </div>
@@ -96,10 +95,10 @@
   <section class="block" id="subtitles">
     <div class="two">
       <div>
-        <h2>Legendas em chinês e inglês para qualquer filme</h2>
-        <p class="sub">Escolha Legendas com IA e continue assistindo. Quando ficarem prontas, a nova faixa liga sozinha, com o chinês em cima e o inglês embaixo.</p>
-        <ul class="sources"><li><span class="from">Um filme com legendas em inglês</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">Chinês + inglês</span></li><li><span class="from">Um filme coreano, japonês ou francês sem nenhuma legenda</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">Ouve os diálogos e escreve chinês + inglês</span></li></ul>
-        <ul class="facts"><li>Feitas no seu Mac. Nada é enviado e não precisa de conta.</li><li>Os nomes continuam iguais de um episódio para o outro.</li><li>O chinês é escrito como nas legendas do cinema de Hong Kong, em caracteres tradicionais.</li><li>Você também pode criar legendas só em inglês.</li></ul>
+        <h2>Legendas para filmes que não têm</h2>
+        <p class="sub">Escolha Legendas com IA e continue assistindo. O Castflow ouve os diálogos e escreve legendas em inglês; quando ficam prontas, a nova faixa liga sozinha.</p>
+        <ul class="sources"><li><span class="from">Um filme coreano, japonês ou francês sem legendas</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">Legendas em inglês</span></li><li><span class="from">Um filme com legendas em inglês</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">Chinês e inglês também, se quiser</span></li></ul>
+        <ul class="facts"><li>Feitas no seu Mac. Nada é enviado e não precisa de conta.</li><li>Os nomes continuam iguais de um episódio para o outro.</li><li>Você pode continuar assistindo enquanto ele trabalha: ele mostra quanto falta.</li></ul>
       </div>
       <figure class="shot"><img src="../img/window-ai.jpg" alt="Castflow reproduzindo o filme de demonstração com legendas de IA" width="1400" height="1418" loading="lazy">
         <figcaption>Requer 8 GB de memória e um download único de 3,1 GB.</figcaption></figure>
@@ -144,7 +143,7 @@
     <details><summary>É uma assinatura?</summary><p>Não. Você compra o Castflow uma vez na Mac App Store e tem todos os recursos, incluindo as legendas com IA. As atualizações são grátis.</p></details>
     <details><summary>As legendas com IA precisam de internet?</summary><p>Só uma vez, para baixar os modelos de IA (3,1 GB) na primeira vez. Depois funcionam sem conexão, e nada dos seus vídeos sai do seu Mac.</p></details>
     <details><summary>Quanto tempo levam as legendas com IA?</summary><p>Para um filme de duas horas com legendas em inglês, normalmente de 15 a 25 minutos num Mac recente. Um filme sem legendas leva mais, porque o Castflow ouve os diálogos primeiro. Você pode continuar assistindo enquanto ele trabalha, e ele mostra quanto falta.</p></details>
-    <details><summary>O Castflow está em português?</summary><p>Por enquanto o app está só em inglês. As legendas podem estar em qualquer idioma; as legendas com IA são em chinês e inglês.</p></details>
+    <details><summary>O Castflow está em português?</summary><p>Por enquanto o app está só em inglês. As legendas podem estar em qualquer idioma; as legendas com IA são em inglês, ou em chinês e inglês.</p></details>
     <details><summary>Posso colar um link do YouTube?</summary><p>Não. O Castflow reproduz links para arquivos de vídeo, como .mp4, .mkv ou .m3u8 num site, num NAS ou na nuvem, e não páginas de sites de vídeo como o YouTube.</p></details>
     <details><summary>Minha TV não está na lista. Vai funcionar?</summary><p>Se ela tiver Chromecast integrado ou Google TV, sim. Se não, um Chromecast ou uma Apple TV conectados funcionam com qualquer TV com HDMI.</p></details>
     <details><summary>Onde posso comprar?</summary><p>Na Mac App Store, em todos os países, exceto os da União Europeia.</p></details>

@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Made by src/build.py from src/page.html and src/strings.py: edit those, not this file. -->
 <title>Castflow – Macやテレビでビデオを再生</title>
-<meta name="description" content="CastflowはMKV、4K、HDR、5.1chのビデオをMacで再生し、ChromecastやApple TVに送ります。Macの中で、どんな映画にも中国語と英語の字幕を作れます。">
+<meta name="description" content="CastflowはMKV、4K、HDR、5.1chのビデオをMacで再生し、ChromecastやApple TVに送ります。字幕のない映画には、Macの中で字幕を作ることもできます。">
 <meta name="theme-color" content="#15122B">
 <meta property="og:title" content="Castflow">
-<meta property="og:description" content="CastflowはMKV、4K、HDR、5.1chのビデオをMacで再生し、ChromecastやApple TVに送ります。Macの中で、どんな映画にも中国語と英語の字幕を作れます。">
+<meta property="og:description" content="CastflowはMKV、4K、HDR、5.1chのビデオをMacで再生し、ChromecastやApple TVに送ります。字幕のない映画には、Macの中で字幕を作ることもできます。">
 <meta property="og:image" content="https://drawohua.github.io/castflow/img/og.jpg">
 <link rel="alternate" hreflang="en" href="https://drawohua.github.io/castflow/">
 <link rel="alternate" hreflang="zh-Hant" href="https://drawohua.github.io/castflow/zh/">
@@ -38,7 +38,7 @@
   <div class="wrap hero-in">
     <div>
       <h1 class="cue">ビデオを、<br>大きな画面で。</h1>
-      <p class="lede">Castflowは、Macの中のビデオを<b>MKV、4K、HDR、5.1chサラウンド</b>までそのまま再生します。Macで観ても、<b>Chromecast</b>や<b>Apple TV</b>に送っても。さらに、どんな映画にも<b>中国語と英語の字幕</b>をMacの中で作れます。</p>
+      <p class="lede">Castflowは、Macの中のビデオを<b>MKV、4K、HDR、5.1chサラウンド</b>までそのまま再生します。Macで観ても、<b>Chromecast</b>や<b>Apple TV</b>に送っても。字幕のない映画には、Macの中で<b>字幕を作る</b>こともできます。</p>
       <div class="cta">
         <a class="store-badge" href="https://apps.apple.com/app/id6823795060" rel="noopener"><img src="../img/badges/mac-app-store-ja-jp-black.svg" alt="Mac App Storeからダウンロード" height="54"></a>
         <a class="btn btn-line" href="#tv">再生できるものを見る</a>
@@ -71,7 +71,6 @@
       <div class="tv-bar">字幕
         <div class="track" role="group" aria-label="字幕トラック">
           <button type="button" data-mode="own" aria-pressed="true">日本語</button>
-          <button type="button" data-mode="ai" aria-pressed="false">AI：中国語＋英語</button>
           <button type="button" data-mode="off" aria-pressed="false">オフ</button>
         </div>
       </div>
@@ -96,10 +95,10 @@
   <section class="block" id="subtitles">
     <div class="two">
       <div>
-        <h2>どんな映画にも、中国語と英語の字幕を</h2>
-        <p class="sub">「AI字幕」を選んだら、そのまま観続けてください。できあがると新しい字幕トラックが自動でオンになり、中国語が上、英語が下に表示されます。</p>
-        <ul class="sources"><li><span class="from">英語字幕のある映画</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">中国語＋英語</span></li><li><span class="from">字幕がまったくない韓国語、日本語、フランス語の映画</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">台詞を聞き取ってから、中国語＋英語を作成</span></li></ul>
-        <ul class="facts"><li>Macの中で作ります。何もアップロードせず、アカウントも不要です。</li><li>人名の訳し方はエピソードをまたいでも同じです。</li><li>中国語は香港の映画字幕のような書き方の繁体字です。</li><li>英語だけの字幕を作ることもできます。</li></ul>
+        <h2>字幕のない映画にも、字幕を</h2>
+        <p class="sub">「AI字幕」を選んだら、そのまま観続けてください。Castflowが台詞を聞き取って英語の字幕を作り、できあがると新しい字幕トラックが自動でオンになります。</p>
+        <ul class="sources"><li><span class="from">字幕のない韓国語、フランス語、スペイン語の映画</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">英語の字幕</span></li><li><span class="from">英語字幕のある映画</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">中国語と英語の字幕も作れます</span></li></ul>
+        <ul class="facts"><li>Macの中で作ります。何もアップロードせず、アカウントも不要です。</li><li>人名の訳し方はエピソードをまたいでも同じです。</li><li>作成中も観続けられ、残り時間が表示されます。</li></ul>
       </div>
       <figure class="shot"><img src="../img/window-ai.jpg" alt="CastflowでAI字幕付きのデモ映像を再生しているところ" width="1400" height="1418" loading="lazy">
         <figcaption>8GBのメモリと、初回のみ3.1GBのダウンロードが必要です。</figcaption></figure>
@@ -144,7 +143,7 @@
     <details><summary>サブスクリプションですか？</summary><p>いいえ。Mac App Storeで一度購入すれば、AI字幕を含むすべての機能が使えます。アップデートも無料です。</p></details>
     <details><summary>AI字幕にインターネットは必要？</summary><p>初めて使うときに一度だけ、AIモデル（3.1GB）のダウンロードが必要です。その後は接続なしで使え、ビデオの内容がMacの外に出ることはありません。</p></details>
     <details><summary>AI字幕にはどのくらいかかる？</summary><p>英語字幕付きの2時間の映画なら、最近のMacで通常15〜25分です。字幕のない映画は先に台詞を聞き取るので、もう少しかかります。作成中も観続けられ、残り時間が表示されます。</p></details>
-    <details><summary>Castflowは日本語表示に対応していますか？</summary><p>アプリの画面は今のところ英語のみです。字幕はどの言語でも表示でき、AI字幕は中国語と英語です。</p></details>
+    <details><summary>Castflowは日本語表示に対応していますか？</summary><p>アプリの画面は今のところ英語のみです。字幕はどの言語でも表示でき、AI字幕は英語、または中国語と英語です。</p></details>
     <details><summary>YouTubeのリンクは使えますか？</summary><p>いいえ。Castflowが再生できるのは、ウェブサイト、NAS、クラウドドライブ上の.mp4、.mkv、.m3u8などのビデオファイルへのリンクです。YouTubeのような動画サイトのページは再生できません。</p></details>
     <details><summary>うちのテレビが一覧にありません。</summary><p>Chromecast内蔵やGoogle TVのテレビなら使えます。それ以外でも、ChromecastかApple TVをつなげば、HDMIのあるテレビで使えます。</p></details>
     <details><summary>どこで買えますか？</summary><p>Mac App Storeで、欧州連合（EU）以外のすべての国と地域で販売しています。</p></details>
