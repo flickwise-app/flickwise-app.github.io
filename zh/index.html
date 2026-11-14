@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Castflow – 在 Mac 或電視上播放你的影片</title>
+<meta name="description" content="Castflow 在 Mac 上播放 MKV、4K、HDR 及 5.1 聲道影片，亦可投放到 Chromecast 或 Apple TV，更可以在 Mac 上為任何電影製作中英字幕。">
+<meta name="theme-color" content="#15122B">
+<meta property="og:title" content="Castflow">
+<meta property="og:description" content="在 Mac 或電視上播放你的影片，中英字幕在 Mac 上即時製作。">
+<meta property="og:image" content="https://drawohua.github.io/castflow/img/og.jpg">
+<link rel="alternate" hreflang="en" href="https://drawohua.github.io/castflow/">
+<link rel="alternate" hreflang="zh-Hant" href="https://drawohua.github.io/castflow/zh/">
+<link rel="icon" href="../img/icon.png"><link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../"><img src="../img/icon.png" alt="" width="32" height="32">Castflow</a>
+  <nav aria-label="Main">
+    <a class="hide-sm" href="#tv">播放格式</a>
+    <a class="hide-sm" href="#subtitles">AI 字幕</a>
+    <a class="hide-sm" href="#questions">常見問題</a>
+    <a class="lang" href="../" lang="en" hreflang="en">English</a>
+  </nav>
+</div></header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <h1 class="cue"><span class="zh">把你的電影放上電視。</span><span class="en" lang="en">Your videos, on the big screen.</span></h1>
+      <p class="lede">Castflow 播放你 Mac 上的影片，<b>MKV、4K、HDR、5.1 聲道</b>都可以，在 Mac 上看，或者投放到 <b>Chromecast</b> 或 <b>Apple TV</b>。它更可以在你的 Mac 上，為任何電影製作<b>中英字幕</b>。</p>
+      <div class="cta">
+        <a class="btn btn-sun" href="https://apps.apple.com/app/id6823795060" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>在 Mac App Store 下載</a>
+        <a class="btn btn-line" href="#tv">看看支援甚麼格式</a>
+        <p class="cta-note">一次購買，無需訂閱。適用於 Apple 晶片的 Mac。</p>
+      </div>
+    </div>
+
+    <figure class="tv" aria-label="電視正在播放 Castflow 示範影片，配上中英字幕">
+      <div class="tv-screen">
+        <svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#3A3378"/><stop offset=".35" stop-color="#7E4E9C"/><stop offset=".62" stop-color="#E07B72"/><stop offset=".86" stop-color="#F2B470"/>
+            </linearGradient>
+            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E4387"/><stop offset="1" stop-color="#231D48"/></linearGradient>
+          </defs>
+          <rect width="1600" height="600" fill="url(#sky)"/>
+          <circle cx="1085" cy="600" r="110" fill="#F9DFA0"/>
+          <path d="M0 380 L160 362 L520 466 L830 600 L0 600Z" fill="#221B3E"/>
+          <rect y="598" width="1600" height="302" fill="url(#sea)"/>
+          <g class="glints" stroke="#F9DFA0" stroke-width="4" stroke-linecap="round" opacity=".85">
+            <line x1="1015" y1="612" x2="1155" y2="612"/><line x1="1025" y1="632" x2="1148" y2="632"/><line x1="1032" y1="652" x2="1140" y2="652"/>
+            <line x1="1040" y1="672" x2="1132" y2="672"/><line x1="1047" y1="692" x2="1124" y2="692"/><line x1="1054" y1="712" x2="1116" y2="712"/>
+            <line x1="1060" y1="732" x2="1110" y2="732"/><line x1="1066" y1="752" x2="1104" y2="752"/>
+          </g>
+        </svg>
+        <div class="tv-cue cue" aria-live="off"></div>
+      </div>
+      <div class="tv-stand" aria-hidden="true"></div>
+      <div class="tv-bar">字幕
+        <div class="track" role="group" aria-label="字幕軌">
+          <button type="button" data-mode="both" aria-pressed="true">AI: 中文 + English</button>
+          <button type="button" data-mode="en" aria-pressed="false">英文</button>
+          <button type="button" data-mode="off" aria-pressed="false">關閉</button>
+        </div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="block" id="tv">
+    <h2>原畫直送，或者一邊播一邊轉換</h2>
+    <p class="sub">螢幕能播放的，Castflow 就原畫直送；播放不到的，才即時轉換。揀一個檔案和一個螢幕試試看。</p>
+    <div class="route" data-text='{
+      "asIs": "原畫直送", "convert": "即時轉換",
+      "rules": {
+        "hevc/mac": ["as-is", "4K 和 HDR 與檔案完全一樣。", "在 Castflow 的視窗播放，不會重新壓縮。"],
+        "hevc/appletv": ["as-is", "Apple TV 4K 上完整 4K 及 HDR10。", "畫面經 AirPlay 原封不動送出。（少數關鍵影格相隔太遠的檔案會改為轉換。）"],
+        "hevc/cc4k": ["as-is", "Chromecast 上完整 4K 及 HDR10。", "畫面原封不動送到電視。（少數關鍵影格相隔太遠的檔案會改為轉換。）"],
+        "hevc/cc": ["convert", "為播放不到 4K 的電視轉為 1080p。", "由 Mac 的硬件影片引擎一邊播一邊處理，HDR 色彩保持正常，不會變灰。"],
+        "h264/*": ["as-is", "以原有畫質送出。", "毋須轉換：這些螢幕全部都能播放 H.264。"],
+        "avi/*": ["convert", "為螢幕轉成 H.264。", "由 Mac 的硬件影片引擎一邊播一邊處理，所以即刻開始，Mac 亦不會發熱。照樣可以跳到任何位置。"],
+        "pgs/*": ["convert", "你揀的字幕會畫進畫面。", "藍光及 DVD 字幕是圖片而不是文字，所以 Castflow 會一邊播一邊把它畫進影片。"]
+      }}'>
+      <div class="pick">
+        <fieldset><legend>檔案</legend><div class="opts">
+          <label><input type="radio" name="file" value="hevc" checked><span>4K HDR 電影<small>MKV, HEVC</small></span></label>
+          <label><input type="radio" name="file" value="h264"><span>電視劇集<small>MP4, H.264</small></span></label>
+          <label><input type="radio" name="file" value="avi"><span>舊家庭錄影<small>AVI, DivX</small></span></label>
+          <label><input type="radio" name="file" value="pgs"><span>藍光備份<small>附光碟字幕</small></span></label>
+        </div></fieldset>
+        <fieldset><legend>螢幕</legend><div class="opts">
+          <label><input type="radio" name="screen" value="mac" checked><span>這部 Mac</span></label>
+          <label><input type="radio" name="screen" value="appletv"><span>Apple TV 4K</span></label>
+          <label><input type="radio" name="screen" value="cc4k"><span>Chromecast with Google TV</span></label>
+          <label><input type="radio" name="screen" value="cc"><span>舊款 1080p Chromecast</span></label>
+        </div></fieldset>
+      </div>
+      <div class="result" aria-live="polite"><span class="badge"></span><div><p class="what"></p><p class="how"></p></div></div>
+    </div>
+    <ul class="formats" aria-label="Castflow 支援的格式">
+      <li><b>檔案</b> MKV、MP4、MOV、AVI、WebM 等等</li>
+      <li><b>畫面</b> 4K、HEVC、HDR10、Dolby Vision</li>
+      <li><b>聲音</b> 5.1 及 7.1、Dolby Digital、Dolby Digital Plus</li>
+      <li><b>連結</b> 網上、NAS 或雲端硬碟上的影片檔</li>
+    </ul>
+  </section>
+
+  <section class="block" id="subtitles">
+    <div class="two">
+      <div>
+        <h2>任何電影，都有中英字幕</h2>
+        <p class="sub">揀「AI 字幕」，然後繼續看。字幕做好後會自動開啟，中文在上、英文在下。</p>
+        <ul class="sources">
+          <li><span class="from">有英文字幕的電影</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">中文 + English</span></li>
+          <li><span class="from">完全沒有字幕的韓國、日本或法國電影</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">先聽對白，再寫出中文 + English</span></li>
+        </ul>
+        <ul class="facts">
+          <li>在你的 Mac 上製作，不會上載任何東西，亦毋須帳戶。</li>
+          <li>人名譯法每一集都一樣。</li>
+          <li>用香港電影字幕的寫法，繁體中文。</li>
+          <li>外語片亦可以只做英文字幕。</li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="../img/window-ai.jpg" alt="Castflow 播放 The Long Coast，AI 字幕中文在上、英文在下" width="1400" height="1418" loading="lazy">
+        <figcaption>需要 8 GB 記憶體，並一次性下載 3.1 GB。</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>在 Mac 上，也是一部好用的播放器</h2>
+    <p class="sub">身邊沒有電視？Castflow 本身就是完整的影片播放器，同樣的檔案、同樣的字幕。</p>
+    <figure class="wide"><img src="../img/controls.jpg" alt="Castflow 全螢幕：雙語字幕在控制列上方" width="1500" height="480" loading="lazy"></figure>
+    <div class="keys">
+      <div><h3>不礙眼的全螢幕</h3><p>控制列會自動隱藏，亦可以隨意移位。</p></div>
+      <div><h3>播放速度、畫中畫、置頂</h3><p>0.5× 至 2×，畫中畫同樣顯示字幕。</p></div>
+      <div><h3>各種字幕檔</h3><p>影片內置或放在旁邊（.srt、.ass、.vtt），任何編碼的中文都讀得到，簡繁互換。</p></div>
+      <div><h3>全部有快捷鍵</h3><p>在畫面上左右捲動即可前後跳 10 秒。<kbd>⌥⌘S</kbd> 連字幕一起截圖。</p></div>
+      <div><h3>字幕隨你調</h3><p>大小、描邊、半透明或實色底，字幕快了或慢了亦可以調時間。</p></div>
+      <div><h3>媒體鍵</h3><p>用鍵盤、AirPods 或控制中心播放、暫停及跳集。</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="two">
+      <ol class="queue" aria-label="播放清單中的劇集">
+        <li class="done"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>The Long Coast S01E01</span><span class="t">已看</span></li>
+        <li class="done"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>The Long Coast S01E02</span><span class="t">已看</span></li>
+        <li class="now"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>The Long Coast S01E03<span class="meter"><i style="width:38%"></i></span></span><span class="t">由 18:42 繼續</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7.5 5v14M16.5 5v14M3.5 9.5h4M3.5 14.5h4M16.5 9.5h4M16.5 14.5h4"/></svg><span>The Long Coast S01E04</span><span class="t">下一集</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7.5 5v14M16.5 5v14M3.5 9.5h4M3.5 14.5h4M16.5 9.5h4M16.5 14.5h4"/></svg><span>The Long Coast S01E05</span><span class="t"></span></li>
+      </ol>
+      <div>
+        <h2>追劇，最順手</h2>
+        <p class="sub">把整季的資料夾拖進來，劇集會自動按次序排好。播完一集，下一集自動開始；每段影片看到哪裡，Castflow 都會記住。</p>
+        <p class="small">隨時停下，開始畫面會讓你由同一秒繼續看。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>配合你家中的螢幕</h2>
+    <div class="screens">
+      <div class="screen"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="6" y="9" width="36" height="24" rx="3"/><path d="M18 39h12M24 33v6"/></svg><h3>Chromecast 及 Google TV</h3><p>Chromecast、Chromecast with Google TV、Google TV Streamer，以及內置 Chromecast 的電視。</p></div>
+      <div class="screen"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 32H9a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3h30a3 3 0 0 1 3 3v18a3 3 0 0 1-3 3h-3"/><path d="M24 28l9 12H15z"/></svg><h3>Apple TV（AirPlay）</h3><p>Apple TV 4K 上最高 4K 及 HDR。Castflow 會自動找到並記住你的電視。</p></div>
+      <div class="screen"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="10" width="28" height="19" rx="2"/><path d="M5 35h38l-2 3H7z"/></svg><h3>這部 Mac</h3><p>在視窗、全螢幕或畫中畫觀看。</p></div>
+    </div>
+    <p class="needs">在電視上觀看時，Mac 和電視需要連接同一個 Wi-Fi。Castflow 需要 macOS 14 Sonoma 或以上，以及配備 Apple 晶片的 Mac。</p>
+  </section>
+</div>
+
+<section class="private">
+  <div class="wrap">
+    <h2>你的影片，留在你的 Mac</h2>
+    <div class="three">
+      <div><h3>毋須帳戶</h3><p>打開就播，不用登記任何東西。</p></div>
+      <div><h3>不作追蹤</h3><p>Castflow 不收集任何資料，連你怎樣使用都不會記錄。</p></div>
+      <div><h3>不會上載</h3><p>影片經你自己的 Wi-Fi 直接由 Mac 送到電視，AI 字幕亦在 Mac 上製作。</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="block faq" id="questions">
+    <h2>常見問題</h2>
+    <details><summary>需要訂閱嗎？</summary><p>不用。在 Mac App Store 買一次，所有功能包括 AI 字幕都齊，日後更新亦免費。</p></details>
+    <details><summary>AI 字幕需要上網嗎？</summary><p>只在第一次使用時，需要下載 AI 模型（3.1 GB）。之後不用上網都可以製作，影片內容不會離開你的 Mac。</p></details>
+    <details><summary>AI 字幕要多久？</summary><p>一部兩小時、附英文字幕的電影，在較新的 Mac 上通常需要 15 至 25 分鐘。沒有字幕的電影要先聽對白，所以會久一點。製作期間可以繼續觀看，畫面會顯示大約還需多久。</p></details>
+    <details><summary>可以貼上 YouTube 連結嗎？</summary><p>不可以。Castflow 播放的是影片檔連結，例如網站、NAS 或雲端硬碟上的 .mp4、.mkv、.m3u8，而不是 YouTube 這類影片網站的網頁。</p></details>
+    <details><summary>我的電視不在列表上，可以用嗎？</summary><p>如果電視內置 Chromecast 或 Google TV，就可以。否則接上一部 Chromecast 或 Apple TV，任何有 HDMI 的電視都可以用。</p></details>
+    <details><summary>在哪裡可以買到？</summary><p>Mac App Store，歐盟以外的所有國家及地區都有售。</p></details>
+  </section>
+
+  <section class="get">
+    <img class="icon" src="../img/icon.png" alt="" width="112" height="112">
+    <h2>下載 Castflow</h2>
+    <p class="sub">一次購買，全部功能，無需訂閱。</p>
+    <div class="cta">
+      <a class="btn btn-sun" href="https://apps.apple.com/app/id6823795060" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>在 Mac App Store 下載</a>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <div class="links"><a href="../privacy.html">私隱政策（英文）</a><a href="mailto:au_howard@yahoo.com.hk">支援：au_howard@yahoo.com.hk</a><a href="../" lang="en">English</a></div>
+  <p>Chromecast 及 Google TV 是 Google LLC 的商標。Castflow 與 Google 並無關連，亦未獲其認可。Apple TV、AirPlay 及 Mac 是 Apple Inc. 的商標。Dolby、Dolby Vision 及 Dolby Digital 是 Dolby Laboratories 的商標。Castflow 依 LGPL 使用 FFmpeg。</p>
+  <p>圖中的影片 The Long Coast 是為 Castflow 繪畫的示範片。</p>
+</div></footer>
+<script src="../site.js"></script>
+</body>
+</html>
