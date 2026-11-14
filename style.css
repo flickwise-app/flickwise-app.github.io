@@ -23,7 +23,7 @@
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { margin: 0; background: var(--night); color: var(--ink); font: 17px/1.6 var(--sans); }
-:lang(zh-Hant) body, body:lang(zh-Hant) { line-height: 1.75; }
+:lang(zh-Hant) body, body:lang(zh-Hant), body:lang(zh-Hans), body:lang(ja), body:lang(ko) { line-height: 1.75; }
 img { max-width: 100%; height: auto; }
 a { color: var(--moon); text-underline-offset: 3px; }
 a:hover { color: #fff; }
@@ -50,7 +50,19 @@ p { margin: 0 0 14px; }
 .bar nav { display: flex; align-items: center; gap: 22px; font-size: 15px; }
 .bar nav a { color: var(--muted); text-decoration: none; font-weight: 500; }
 .bar nav a:hover, .bar nav a[aria-current] { color: var(--ink); }
-.bar nav .lang { border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; }
+.langs { position: relative; }
+.langs summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 6px; color: var(--muted); font-weight: 500;
+                 border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; }
+.langs summary::-webkit-details-marker { display: none; }
+.langs summary:hover, .langs[open] summary { color: var(--ink); }
+.langs summary svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.lang-menu { position: absolute; right: 0; top: calc(100% + 8px); display: grid; min-width: 168px; padding: 6px; border-radius: 14px;
+             background: var(--dusk); box-shadow: 0 0 0 1px var(--line), 0 20px 40px -12px rgba(0,0,0,.7); }
+.bar nav .lang-menu a { color: var(--ink); padding: 8px 12px; border-radius: 9px; }
+.bar nav .lang-menu a:hover { background: var(--dusk-2); }
+.bar nav .lang-menu a[aria-current] { color: var(--sun); }
+.store-badge { display: inline-flex; border-radius: 10px; }
+.store-badge img { display: block; height: 54px; width: auto; }
 @media (max-width: 720px) { .bar nav .hide-sm { display: none; } }
 
 /* Buttons */
@@ -75,9 +87,9 @@ p { margin: 0 0 14px; }
 .hero-in { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.3fr); gap: 64px; align-items: center; padding-top: 84px; padding-bottom: 96px; min-height: min(760px, calc(100vh - 60px)); }
 .hero h1 { font-size: clamp(40px, 5.6vw, 68px); line-height: 1.04; letter-spacing: -1.2px; font-weight: 800; text-align: left; margin-bottom: 26px; }
 .hero h1 .zh { font-size: .62em; letter-spacing: 2px; margin-bottom: 10px; font-weight: 700; white-space: nowrap; }
-:lang(zh-Hant) .hero h1 { letter-spacing: 0; line-height: 1.15; }
-:lang(zh-Hant) .hero h1 .zh { font-size: .74em; letter-spacing: 1px; white-space: nowrap; }
-:lang(zh-Hant) .hero h1 .en { font-size: .62em; letter-spacing: -.4px; margin-top: 8px; }
+.hero h1:lang(zh-Hant), .hero h1:lang(zh-Hans), .hero h1:lang(ja), .hero h1:lang(ko) { font-size: clamp(36px, 4.6vw, 60px); letter-spacing: 0; line-height: 1.2; }
+:lang(ko) h1, :lang(ko) h2, :lang(ko) h3 { word-break: keep-all; }
+:lang(ja) h2, :lang(zh-Hant) h2, :lang(zh-Hans) h2 { line-break: strict; }
 .lede { color: var(--muted); font-size: 19px; max-width: 30em; margin-bottom: 28px; }
 .lede b { color: var(--ink); font-weight: 600; }
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; }

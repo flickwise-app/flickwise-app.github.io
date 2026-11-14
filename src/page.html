@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Made by src/build.py from src/page.html and src/strings.py: edit those, not this file. -->
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<meta name="theme-color" content="#15122B">
+<meta property="og:title" content="Castflow">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:image" content="https://drawohua.github.io/castflow/img/og.jpg">
+{{alternates}}
+<link rel="icon" href="{{up}}img/icon.png"><link rel="apple-touch-icon" href="{{up}}img/icon.png">
+<link rel="stylesheet" href="{{up}}style.css">
+</head>
+<body>
+<a class="skip" href="#main">{{skip}}</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="./"><img src="{{up}}img/icon.png" alt="" width="32" height="32">Castflow</a>
+  <nav aria-label="{{nav_label}}">
+    <a class="hide-sm" href="#tv">{{nav_tv}}</a>
+    <a class="hide-sm" href="#subtitles">{{nav_ai}}</a>
+    <a class="hide-sm" href="#questions">{{nav_q}}</a>
+    {{langmenu}}
+  </nav>
+</div></header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <h1 class="cue">{{h1}}</h1>
+      <p class="lede">{{lede}}</p>
+      <div class="cta">
+        {{badge}}
+        <a class="btn btn-line" href="#tv">{{cta_more}}</a>
+        <p class="cta-note">{{cta_note}}</p>
+      </div>
+    </div>
+
+    <figure class="tv" aria-label="{{tv_label}}" data-cues='{{cues}}'>
+      <div class="tv-screen">
+        <svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#3A3378"/><stop offset=".35" stop-color="#7E4E9C"/><stop offset=".62" stop-color="#E07B72"/><stop offset=".86" stop-color="#F2B470"/>
+            </linearGradient>
+            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E4387"/><stop offset="1" stop-color="#231D48"/></linearGradient>
+          </defs>
+          <rect width="1600" height="600" fill="url(#sky)"/>
+          <circle cx="1085" cy="600" r="110" fill="#F9DFA0"/>
+          <path d="M0 380 L160 362 L520 466 L830 600 L0 600Z" fill="#221B3E"/>
+          <rect y="598" width="1600" height="302" fill="url(#sea)"/>
+          <g class="glints" stroke="#F9DFA0" stroke-width="4" stroke-linecap="round" opacity=".85">
+            <line x1="1015" y1="612" x2="1155" y2="612"/><line x1="1025" y1="632" x2="1148" y2="632"/><line x1="1032" y1="652" x2="1140" y2="652"/>
+            <line x1="1040" y1="672" x2="1132" y2="672"/><line x1="1047" y1="692" x2="1124" y2="692"/><line x1="1054" y1="712" x2="1116" y2="712"/>
+            <line x1="1060" y1="732" x2="1110" y2="732"/><line x1="1066" y1="752" x2="1104" y2="752"/>
+          </g>
+        </svg>
+        <div class="tv-cue cue" aria-live="off"></div>
+      </div>
+      <div class="tv-stand" aria-hidden="true"></div>
+      <div class="tv-bar">{{subs_label}}
+        <div class="track" role="group" aria-label="{{track_label}}">
+          <button type="button" data-mode="own" aria-pressed="true">{{track_own}}</button>
+          <button type="button" data-mode="ai" aria-pressed="false">{{track_ai}}</button>
+          <button type="button" data-mode="off" aria-pressed="false">{{track_off}}</button>
+        </div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="block" id="tv">
+    <h2>{{route_h2}}</h2>
+    <p class="sub">{{route_sub}}</p>
+    <div class="route" data-text='{{route_json}}'>
+      <div class="pick">
+        <fieldset><legend>{{legend_file}}</legend><div class="opts">{{files}}</div></fieldset>
+        <fieldset><legend>{{legend_screen}}</legend><div class="opts">{{screens_opts}}</div></fieldset>
+      </div>
+      <div class="result" aria-live="polite"><span class="badge"></span><div><p class="what"></p><p class="how"></p></div></div>
+    </div>
+    <ul class="formats" aria-label="{{formats_label}}">{{formats}}</ul>
+  </section>
+
+  <section class="block" id="subtitles">
+    <div class="two">
+      <div>
+        <h2>{{ai_h2}}</h2>
+        <p class="sub">{{ai_sub}}</p>
+        <ul class="sources">{{sources}}</ul>
+        <ul class="facts">{{facts}}</ul>
+      </div>
+      <figure class="shot"><img src="{{up}}img/window-ai.jpg" alt="{{shot_alt}}" width="1400" height="1418" loading="lazy">
+        <figcaption>{{shot_cap}}</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>{{player_h2}}</h2>
+    <p class="sub">{{player_sub}}</p>
+    <figure class="wide"><img src="{{up}}img/controls.jpg" alt="{{strip_alt}}" width="1500" height="480" loading="lazy"></figure>
+    <div class="keys">{{keys}}</div>
+  </section>
+
+  <section class="block">
+    <div class="two">
+      <ol class="queue" aria-label="{{queue_label}}">{{queue}}</ol>
+      <div>
+        <h2>{{series_h2}}</h2>
+        <p class="sub">{{series_sub}}</p>
+        <p class="small">{{series_small}}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>{{screens_h2}}</h2>
+    <div class="screens">{{screens}}</div>
+    <p class="needs">{{needs}}</p>
+  </section>
+</div>
+
+<section class="private">
+  <div class="wrap">
+    <h2>{{private_h2}}</h2>
+    <div class="three">{{private}}</div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="block faq" id="questions">
+    <h2>{{faq_h2}}</h2>
+    {{faq}}
+  </section>
+
+  <section class="get">
+    <img class="icon" src="{{up}}img/icon.png" alt="" width="112" height="112">
+    <h2>{{get_h2}}</h2>
+    <p class="sub">{{get_sub}}</p>
+    <div class="cta">{{badge}}</div>
+  </section>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <div class="links"><a href="{{up}}privacy.html">{{privacy}}</a><a href="mailto:au_howard@yahoo.com.hk">{{support}}</a></div>
+  <p>{{trademarks}}</p>
+  <p>{{film_note}}</p>
+</div></footer>
+<script src="{{up}}site.js"></script>
+</body>
+</html>

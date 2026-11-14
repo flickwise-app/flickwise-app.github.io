@@ -3,14 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Made by src/build.py from src/page.html and src/strings.py: edit those, not this file. -->
 <title>Castflow – play your videos on your Mac or your TV</title>
 <meta name="description" content="Castflow plays MKV, 4K, HDR and 5.1 on your Mac and sends them to Chromecast or Apple TV. It can also make Chinese and English subtitles for any film, on your Mac.">
 <meta name="theme-color" content="#15122B">
 <meta property="og:title" content="Castflow">
-<meta property="og:description" content="Play your videos on your Mac or your TV, with Chinese and English subtitles made on your Mac.">
+<meta property="og:description" content="Castflow plays MKV, 4K, HDR and 5.1 on your Mac and sends them to Chromecast or Apple TV. It can also make Chinese and English subtitles for any film, on your Mac.">
 <meta property="og:image" content="https://drawohua.github.io/castflow/img/og.jpg">
 <link rel="alternate" hreflang="en" href="https://drawohua.github.io/castflow/">
 <link rel="alternate" hreflang="zh-Hant" href="https://drawohua.github.io/castflow/zh/">
+<link rel="alternate" hreflang="zh-Hans" href="https://drawohua.github.io/castflow/zh-hans/">
+<link rel="alternate" hreflang="ja" href="https://drawohua.github.io/castflow/ja/">
+<link rel="alternate" hreflang="ko" href="https://drawohua.github.io/castflow/ko/">
+<link rel="alternate" hreflang="es" href="https://drawohua.github.io/castflow/es/">
+<link rel="alternate" hreflang="pt" href="https://drawohua.github.io/castflow/pt/">
+<link rel="alternate" hreflang="x-default" href="https://drawohua.github.io/castflow/">
 <link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -22,7 +29,7 @@
     <a class="hide-sm" href="#tv">Plays everything</a>
     <a class="hide-sm" href="#subtitles">AI subtitles</a>
     <a class="hide-sm" href="#questions">Questions</a>
-    <a class="lang" href="zh/" lang="zh-Hant" hreflang="zh-Hant">中文</a>
+    <details class="langs"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>English</span></summary><div class="lang-menu"><a href="./" lang="en" hreflang="en" aria-current="page">English</a><a href="zh/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="ja/" lang="ja" hreflang="ja">日本語</a><a href="ko/" lang="ko" hreflang="ko">한국어</a><a href="es/" lang="es" hreflang="es">Español</a><a href="pt/" lang="pt" hreflang="pt">Português</a></div></details>
   </nav>
 </div></header>
 
@@ -30,16 +37,16 @@
 <section class="hero">
   <div class="wrap hero-in">
     <div>
-      <h1 class="cue"><span class="zh" lang="zh-Hant">把你的電影放上電視。</span><span class="en">Your videos, on the big screen.</span></h1>
+      <h1 class="cue">Your videos, on the big screen.</h1>
       <p class="lede">Castflow plays the videos on your Mac, <b>MKV, 4K, HDR and 5.1 sound</b> included, right here or on your <b>Chromecast</b> or <b>Apple TV</b>. It can also make <b>Chinese and English subtitles</b> for any film, on your Mac.</p>
       <div class="cta">
-        <a class="btn btn-sun" href="https://apps.apple.com/app/id6823795060" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Get it on the Mac App Store</a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6823795060" rel="noopener"><img src="img/badges/mac-app-store-en-us-black.svg" alt="Download on the Mac App Store" height="54"></a>
         <a class="btn btn-line" href="#tv">See what it plays</a>
         <p class="cta-note">One purchase, no subscription. For Macs with Apple silicon.</p>
       </div>
     </div>
 
-    <figure class="tv" aria-label="A TV playing the Castflow demo film with Chinese and English subtitles">
+    <figure class="tv" aria-label="A TV playing the Castflow demo film with subtitles" data-cues='{&quot;own&quot;: [&quot;The tide comes in twice a day, every day.&quot;, &quot;Your grandfather used to fish right here.&quot;, &quot;When the sun goes down, we head home.&quot;, &quot;Will we come back tomorrow?&quot;, &quot;Every single day.&quot;], &quot;ai&quot;: [[&quot;潮水每日漲兩次，日日如是。&quot;, &quot;The tide comes in twice a day, every day.&quot;], [&quot;你祖父以前就在這裡捕魚。&quot;, &quot;Your grandfather used to fish right here.&quot;], [&quot;等太陽下山，我們就回家。&quot;, &quot;When the sun goes down, we head home.&quot;], [&quot;明天還會再來嗎？&quot;, &quot;Will we come back tomorrow?&quot;], [&quot;每一天都會。&quot;, &quot;Every single day.&quot;]]}'>
       <div class="tv-screen">
         <svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           <defs>
@@ -63,8 +70,8 @@
       <div class="tv-stand" aria-hidden="true"></div>
       <div class="tv-bar">Subtitles
         <div class="track" role="group" aria-label="Subtitle track">
-          <button type="button" data-mode="both" aria-pressed="true">AI: 中文 + English</button>
-          <button type="button" data-mode="en" aria-pressed="false">English</button>
+          <button type="button" data-mode="own" aria-pressed="true">English</button>
+          <button type="button" data-mode="ai" aria-pressed="false">AI: Chinese + English</button>
           <button type="button" data-mode="off" aria-pressed="false">Off</button>
         </div>
       </div>
@@ -76,39 +83,14 @@
   <section class="block" id="tv">
     <h2>As it is, or converted as it plays</h2>
     <p class="sub">Castflow sends a video as it is whenever the screen can take it, and converts only what it can’t. Pick a file and a screen.</p>
-    <div class="route" data-text='{
-      "asIs": "Sent as it is", "convert": "Converted as it plays",
-      "rules": {
-        "hevc/mac": ["as-is", "4K and HDR exactly as they are in the file.", "Played in Castflow’s own window, with nothing re-encoded."],
-        "hevc/appletv": ["as-is", "Full 4K and HDR10 on your Apple TV 4K.", "The picture goes over AirPlay untouched. (A few files with keyframes far apart are converted instead.)"],
-        "hevc/cc4k": ["as-is", "Full 4K and HDR10 on your Chromecast.", "The picture goes to the TV untouched. (A few files with keyframes far apart are converted instead.)"],
-        "hevc/cc": ["convert", "1080p for a TV that can’t show 4K.", "Your Mac’s hardware video engine does it as it plays, and HDR keeps its colours instead of looking grey."],
-        "h264/*": ["as-is", "Sent at its original quality.", "Nothing to convert: H.264 plays on every one of these screens."],
-        "avi/*": ["convert", "Turned into H.264 for the screen.", "Your Mac’s hardware video engine does it as it plays, so it starts at once and your Mac stays cool. You can still skip to any point."],
-        "pgs/*": ["convert", "The subtitle you choose is drawn into the picture.", "Blu-ray and DVD subtitles are pictures, not text, so Castflow paints them into the video as it plays."]
-      }}'>
+    <div class="route" data-text='{&quot;asIs&quot;: &quot;Sent as it is&quot;, &quot;convert&quot;: &quot;Converted as it plays&quot;, &quot;rules&quot;: {&quot;hevc/mac&quot;: [&quot;as-is&quot;, &quot;4K and HDR exactly as they are in the file.&quot;, &quot;Played in Castflow’s own window, with nothing re-encoded.&quot;], &quot;hevc/appletv&quot;: [&quot;as-is&quot;, &quot;Full 4K and HDR10 on your Apple TV 4K.&quot;, &quot;The picture goes over AirPlay untouched. (A few files with keyframes far apart are converted instead.)&quot;], &quot;hevc/cc4k&quot;: [&quot;as-is&quot;, &quot;Full 4K and HDR10 on your Chromecast.&quot;, &quot;The picture goes to the TV untouched. (A few files with keyframes far apart are converted instead.)&quot;], &quot;hevc/cc&quot;: [&quot;convert&quot;, &quot;1080p for a TV that can’t show 4K.&quot;, &quot;Your Mac’s hardware video engine does it as it plays, and HDR keeps its colours instead of looking grey.&quot;], &quot;h264/*&quot;: [&quot;as-is&quot;, &quot;Sent at its original quality.&quot;, &quot;Nothing to convert: H.264 plays on every one of these screens.&quot;], &quot;avi/*&quot;: [&quot;convert&quot;, &quot;Turned into H.264 for the screen.&quot;, &quot;Your Mac’s hardware video engine does it as it plays, so it starts at once and your Mac stays cool. You can still skip to any point.&quot;], &quot;pgs/*&quot;: [&quot;convert&quot;, &quot;The subtitle you choose is drawn into the picture.&quot;, &quot;Blu-ray and DVD subtitles are pictures, not text, so Castflow paints them into the video as it plays.&quot;]}}'>
       <div class="pick">
-        <fieldset><legend>The file</legend><div class="opts">
-          <label><input type="radio" name="file" value="hevc" checked><span>4K HDR film<small>MKV, HEVC</small></span></label>
-          <label><input type="radio" name="file" value="h264"><span>TV episode<small>MP4, H.264</small></span></label>
-          <label><input type="radio" name="file" value="avi"><span>Old home movie<small>AVI, DivX</small></span></label>
-          <label><input type="radio" name="file" value="pgs"><span>Blu-ray copy<small>with disc subtitles</small></span></label>
-        </div></fieldset>
-        <fieldset><legend>The screen</legend><div class="opts">
-          <label><input type="radio" name="screen" value="mac" checked><span>This Mac</span></label>
-          <label><input type="radio" name="screen" value="appletv"><span>Apple TV 4K</span></label>
-          <label><input type="radio" name="screen" value="cc4k"><span>Chromecast with Google TV</span></label>
-          <label><input type="radio" name="screen" value="cc"><span>Older 1080p Chromecast</span></label>
-        </div></fieldset>
+        <fieldset><legend>The file</legend><div class="opts"><label><input type="radio" name="file" value="hevc" checked><span>4K HDR film<small>MKV, HEVC</small></span></label><label><input type="radio" name="file" value="h264"><span>TV episode<small>MP4, H.264</small></span></label><label><input type="radio" name="file" value="avi"><span>Old home movie<small>AVI, DivX</small></span></label><label><input type="radio" name="file" value="pgs"><span>Blu-ray copy<small>with disc subtitles</small></span></label></div></fieldset>
+        <fieldset><legend>The screen</legend><div class="opts"><label><input type="radio" name="screen" value="mac" checked><span>This Mac</span></label><label><input type="radio" name="screen" value="appletv"><span>Apple TV 4K</span></label><label><input type="radio" name="screen" value="cc4k"><span>Chromecast with Google TV</span></label><label><input type="radio" name="screen" value="cc"><span>Older 1080p Chromecast</span></label></div></fieldset>
       </div>
       <div class="result" aria-live="polite"><span class="badge"></span><div><p class="what"></p><p class="how"></p></div></div>
     </div>
-    <ul class="formats" aria-label="What Castflow plays">
-      <li><b>Files</b> MKV, MP4, MOV, AVI, WebM and more</li>
-      <li><b>Picture</b> 4K, HEVC, HDR10, Dolby Vision</li>
-      <li><b>Sound</b> 5.1 and 7.1, Dolby Digital and Dolby Digital Plus</li>
-      <li><b>Links</b> a video file on the web, a NAS or a cloud drive</li>
-    </ul>
+    <ul class="formats" aria-label="What Castflow plays"><li><b>Files</b> MKV, MP4, MOV, AVI, WebM and more</li><li><b>Picture</b> 4K, HEVC, HDR10, Dolby Vision</li><li><b>Sound</b> 5.1 and 7.1, Dolby Digital and Dolby Digital Plus</li><li><b>Links</b> a video file on the web, a NAS or a cloud drive</li></ul>
   </section>
 
   <section class="block" id="subtitles">
@@ -116,18 +98,10 @@
       <div>
         <h2>Chinese and English subtitles for any film</h2>
         <p class="sub">Choose AI Subtitles and keep watching. When they’re ready, the new track turns on by itself, with Chinese above English.</p>
-        <ul class="sources">
-          <li><span class="from">A film with English subtitles</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">中文 + English</span></li>
-          <li><span class="from">A Korean, Japanese or French film with no subtitles at all</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">It listens, then writes 中文 + English</span></li>
-        </ul>
-        <ul class="facts">
-          <li>Made on your Mac. Nothing is uploaded and there’s no account.</li>
-          <li>Names stay the same from one episode to the next.</li>
-          <li>Written the way Hong Kong cinema subtitles are, in Traditional Chinese.</li>
-          <li>Or English only, for a film in another language.</li>
-        </ul>
+        <ul class="sources"><li><span class="from">A film with English subtitles</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">Chinese + English</span></li><li><span class="from">A Korean, Japanese or French film with no subtitles at all</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="to">It listens, then writes Chinese + English</span></li></ul>
+        <ul class="facts"><li>Made on your Mac. Nothing is uploaded and there’s no account.</li><li>Names stay the same from one episode to the next.</li><li>Written the way Hong Kong cinema subtitles are, in Traditional Chinese.</li><li>Or English only, for a film in another language.</li></ul>
       </div>
-      <figure class="shot"><img src="img/window-ai.jpg" alt="Castflow playing The Long Coast with AI subtitles: Chinese above English" width="1400" height="1418" loading="lazy">
+      <figure class="shot"><img src="img/window-ai.jpg" alt="Castflow playing The Long Coast with AI subtitles, Chinese above English" width="1400" height="1418" loading="lazy">
         <figcaption>Needs 8 GB of memory and a one-time 3.1 GB download.</figcaption></figure>
     </div>
   </section>
@@ -135,26 +109,13 @@
   <section class="block">
     <h2>A proper player on your Mac too</h2>
     <p class="sub">No TV nearby? Castflow is a full video player, with all the same files and subtitles.</p>
-    <figure class="wide"><img src="img/controls.jpg" alt="Castflow in full screen: two-language subtitles above the controls" width="1500" height="480" loading="lazy"></figure>
-    <div class="keys">
-      <div><h3>Full screen that gets out of the way</h3><p>Controls fade away, and you can move them where you like.</p></div>
-      <div><h3>Speed, Picture in Picture, Float on Top</h3><p>From 0.5× to 2×, with subtitles in Picture in Picture too.</p></div>
-      <div><h3>Every subtitle file</h3><p>Inside the video or next to it (.srt, .ass, .vtt), Chinese in any encoding, Simplified or Traditional.</p></div>
-      <div><h3>Shortcuts for everything</h3><p>Scroll sideways on the picture to skip 10 seconds. <kbd>⌥⌘S</kbd> saves a still with the subtitle in it.</p></div>
-      <div><h3>Subtitles your way</h3><p>Size, an outline, a see-through or solid box, and timing when they’re early or late.</p></div>
-      <div><h3>Media keys</h3><p>Play, pause and skip from your keyboard, AirPods or Control Center.</p></div>
-    </div>
+    <figure class="wide"><img src="img/controls.jpg" alt="Castflow in full screen: subtitles above the controls" width="1500" height="480" loading="lazy"></figure>
+    <div class="keys"><div><h3>Full screen that gets out of the way</h3><p>Controls fade away, and you can move them where you like.</p></div><div><h3>Speed, Picture in Picture, Float on Top</h3><p>From 0.5× to 2×, with subtitles in Picture in Picture too.</p></div><div><h3>Every subtitle file</h3><p>Inside the video or next to it (.srt, .ass, .vtt), Chinese in any encoding, Simplified or Traditional.</p></div><div><h3>Shortcuts for everything</h3><p>Scroll sideways on the picture to skip 10 seconds. <kbd>⌥⌘S</kbd> saves a still with the subtitle in it.</p></div><div><h3>Subtitles your way</h3><p>Size, an outline, a see-through or solid box, and timing when they’re early or late.</p></div><div><h3>Media keys</h3><p>Play, pause and skip from your keyboard, AirPods or Control Center.</p></div></div>
   </section>
 
   <section class="block">
     <div class="two">
-      <ol class="queue" aria-label="A series in the playlist">
-        <li class="done"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>The Long Coast S01E01</span><span class="t">Watched</span></li>
-        <li class="done"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>The Long Coast S01E02</span><span class="t">Watched</span></li>
-        <li class="now"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>The Long Coast S01E03<span class="meter"><i style="width:38%"></i></span></span><span class="t">From 18:42</span></li>
-        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7.5 5v14M16.5 5v14M3.5 9.5h4M3.5 14.5h4M16.5 9.5h4M16.5 14.5h4"/></svg><span>The Long Coast S01E04</span><span class="t">Next</span></li>
-        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7.5 5v14M16.5 5v14M3.5 9.5h4M3.5 14.5h4M16.5 9.5h4M16.5 14.5h4"/></svg><span>The Long Coast S01E05</span><span class="t"></span></li>
-      </ol>
+      <ol class="queue" aria-label="A series in the playlist"><li class="done"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>The Long Coast S01E01</span><span class="t">Watched</span></li><li class="done"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>The Long Coast S01E02</span><span class="t">Watched</span></li><li class="now"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>The Long Coast S01E03<span class="meter"><i style="width:38%"></i></span></span><span class="t">From 18:42</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7.5 5v14M16.5 5v14M3.5 9.5h4M3.5 14.5h4M16.5 9.5h4M16.5 14.5h4"/></svg><span>The Long Coast S01E04</span><span class="t">Next</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7.5 5v14M16.5 5v14M3.5 9.5h4M3.5 14.5h4M16.5 9.5h4M16.5 14.5h4"/></svg><span>The Long Coast S01E05</span><span class="t"></span></li></ol>
       <div>
         <h2>Made for watching a series</h2>
         <p class="sub">Drop in a season’s folder and the episodes line up in order. The next one starts by itself, and Castflow remembers where you stopped in every video.</p>
@@ -165,11 +126,7 @@
 
   <section class="block">
     <h2>Works with the screens you have</h2>
-    <div class="screens">
-      <div class="screen"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="6" y="9" width="36" height="24" rx="3"/><path d="M18 39h12M24 33v6"/></svg><h3>Chromecast and Google TV</h3><p>Chromecast, Chromecast with Google TV, Google TV Streamer, and TVs with Chromecast built in.</p></div>
-      <div class="screen"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 32H9a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3h30a3 3 0 0 1 3 3v18a3 3 0 0 1-3 3h-3"/><path d="M24 28l9 12H15z"/></svg><h3>Apple TV, with AirPlay</h3><p>Up to 4K and HDR on an Apple TV 4K. Castflow finds your TV and remembers it.</p></div>
-      <div class="screen"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="10" width="28" height="19" rx="2"/><path d="M5 35h38l-2 3H7z"/></svg><h3>This Mac</h3><p>Watch in the window, in full screen or in Picture in Picture.</p></div>
-    </div>
+    <div class="screens"><div class="screen"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="6" y="9" width="36" height="24" rx="3"/><path d="M18 39h12M24 33v6"/></svg><h3>Chromecast and Google TV</h3><p>Chromecast, Chromecast with Google TV, Google TV Streamer, and TVs with Chromecast built in.</p></div><div class="screen"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 32H9a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3h30a3 3 0 0 1 3 3v18a3 3 0 0 1-3 3h-3"/><path d="M24 28l9 12H15z"/></svg><h3>Apple TV, with AirPlay</h3><p>Up to 4K and HDR on an Apple TV 4K. Castflow finds your TV and remembers it.</p></div><div class="screen"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="10" width="28" height="19" rx="2"/><path d="M5 35h38l-2 3H7z"/></svg><h3>This Mac</h3><p>Watch in the window, in full screen or in Picture in Picture.</p></div></div>
     <p class="needs">To watch on a TV, your Mac and the TV need to be on the same Wi-Fi. Castflow needs macOS 14 Sonoma or later on a Mac with Apple silicon.</p>
   </section>
 </div>
@@ -177,11 +134,7 @@
 <section class="private">
   <div class="wrap">
     <h2>Your videos stay on your Mac</h2>
-    <div class="three">
-      <div><h3>No account</h3><p>Open it and play. There’s nothing to sign up for.</p></div>
-      <div><h3>No tracking</h3><p>Castflow collects no data at all, not even how you use it.</p></div>
-      <div><h3>Nothing uploaded</h3><p>Videos go straight from your Mac to your TV on your own Wi-Fi, and AI subtitles are made on your Mac.</p></div>
-    </div>
+    <div class="three"><div><h3>No account</h3><p>Open it and play. There’s nothing to sign up for.</p></div><div><h3>No tracking</h3><p>Castflow collects no data at all, not even how you use it.</p></div><div><h3>Nothing uploaded</h3><p>Videos go straight from your Mac to your TV on your own Wi-Fi, and AI subtitles are made on your Mac.</p></div></div>
   </div>
 </section>
 
@@ -200,15 +153,13 @@
     <img class="icon" src="img/icon.png" alt="" width="112" height="112">
     <h2>Get Castflow</h2>
     <p class="sub">One purchase, every feature, no subscription.</p>
-    <div class="cta">
-      <a class="btn btn-sun" href="https://apps.apple.com/app/id6823795060" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Get it on the Mac App Store</a>
-    </div>
+    <div class="cta"><a class="store-badge" href="https://apps.apple.com/app/id6823795060" rel="noopener"><img src="img/badges/mac-app-store-en-us-black.svg" alt="Download on the Mac App Store" height="54"></a></div>
   </section>
 </div>
 </main>
 
 <footer><div class="wrap">
-  <div class="links"><a href="privacy.html">Privacy Policy</a><a href="mailto:au_howard@yahoo.com.hk">Support: au_howard@yahoo.com.hk</a><a href="zh/" lang="zh-Hant">中文版</a></div>
+  <div class="links"><a href="privacy.html">Privacy Policy</a><a href="mailto:au_howard@yahoo.com.hk">Support: au_howard@yahoo.com.hk</a></div>
   <p>Chromecast and Google TV are trademarks of Google LLC. Castflow is not affiliated with or endorsed by Google. Apple TV, AirPlay and Mac are trademarks of Apple Inc. Dolby, Dolby Vision and Dolby Digital are trademarks of Dolby Laboratories. Castflow uses FFmpeg under the LGPL.</p>
   <p>The film in the pictures, The Long Coast, was drawn for Castflow.</p>
 </div></footer>
