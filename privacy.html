@@ -20,7 +20,7 @@
 <p>FlickWise is a Mac app that plays your video files on a Chromecast or AirPlay device on your own network. It is designed to work without collecting any information about you.</p>
 
 <h2>What we collect</h2>
-<p>Nothing. FlickWise has no accounts, no analytics, no advertising and no crash-reporting services. The developer receives no data from the app.</p>
+<p>Nothing. FlickWise has no accounts of its own, no analytics, no advertising and no crash-reporting services. The developer receives no data from the app.</p>
 
 <h2>Your videos and subtitles</h2>
 <p>Videos and subtitle files you open are read on your Mac. To play them on your TV, FlickWise streams them directly from your Mac to the device you choose, over your local network. They are never uploaded to the internet or to the developer. Temporary video segments made during playback are kept in the app's private storage on your Mac and deleted as playback moves on and when you stop.</p>
@@ -28,6 +28,9 @@
 
 <h2>AI Subtitles</h2>
 <p>AI Subtitles make Chinese and English subtitles on your Mac: speech recognition and translation run entirely on your Mac, and neither the video, its sound, nor the subtitles are sent anywhere. The first time you use the feature, and only when you choose to, FlickWise downloads the AI models from Hugging Face (huggingface.co). Like any web download, this request reaches Hugging Face's servers, which see your IP address; it contains nothing about you or your videos. The models and the subtitles you make stay in the app's private storage on your Mac, and you can remove the models in AI Subtitles at any time.</p>
+
+<h2>Online subtitles</h2>
+<p>Subtitles › Search Online looks for subtitles on OpenSubtitles.com, and only when you open it. To find subtitles made for your video, FlickWise sends OpenSubtitles a fingerprint of the file (a number worked out from its size and 128 KB of its data, from which the video can't be rebuilt) and the search words, which start as a tidied-up version of the file's name and which you can change. The subtitle you choose is downloaded to the app's private storage on your Mac. OpenSubtitles sees your IP address, as with any web request, and its own <a href="https://www.opensubtitles.com/en/privacy">privacy policy</a> applies. If you sign in to your OpenSubtitles account, your username and password go only to OpenSubtitles, and the password is kept in your Mac's keychain so FlickWise can sign in again; Sign Out removes it.</p>
 
 <h2>Local network</h2>
 <p>FlickWise asks for Local Network access so it can find Chromecast devices and send video to them. It only talks to devices on your network that you choose to cast to.</p>
