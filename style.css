@@ -176,7 +176,7 @@ kbd { font: 600 13px var(--sans); padding: 2px 7px; border-radius: 6px; backgrou
 .meter i { display: block; height: 100%; background: var(--sun); }
 
 /* Screens it works with */
-.screens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 8px; }
+.screens { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 8px; }
 .screen { padding: 26px; border-radius: var(--r-big); background: var(--dusk); }
 .screen svg { width: 44px; height: 44px; color: var(--moon); margin-bottom: 14px; }
 .screen p { color: var(--muted); font-size: 15.5px; margin: 0; }
@@ -218,10 +218,12 @@ footer p { max-width: 60em; margin: 0 0 6px; }
   .hero-in { grid-template-columns: 1fr; gap: 44px; padding-top: 44px; padding-bottom: 64px; }
   .two { grid-template-columns: 1fr; gap: 34px; }
   .keys { grid-template-columns: 1fr 1fr; }
-  .screens, .private .three { grid-template-columns: 1fr; }
+  .private .three { grid-template-columns: 1fr; }
+  .screens { grid-template-columns: 1fr 1fr; }
   .block { padding-top: 80px; }
 }
 @media (max-width: 600px) {
+  .screens { grid-template-columns: 1fr; }
   .pick { grid-template-columns: 1fr; }
   .route { padding: 20px 16px; }
   .result { grid-template-columns: 1fr; gap: 10px; }

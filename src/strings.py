@@ -464,3 +464,121 @@ S["pt"] = dict(
     trademarks="Chromecast e Google TV são marcas registradas da Google LLC. O FlickWise não é afiliado nem endossado pelo Google. Apple TV, AirPlay e Mac são marcas registradas da Apple Inc. Dolby, Dolby Vision e Dolby Digital são marcas registradas da Dolby Laboratories. O FlickWise usa o FFmpeg sob a licença LGPL.",
     film_note="O filme das imagens, A costa longa, foi desenhado para o FlickWise.",
 )
+
+
+# ---- 1.4: Get Subtitles (subtitles fitted to your copy), smart TVs (DLNA), DVD / Blu-ray folders, Pro trial ----
+NEW14 = {
+    "en": dict(
+        lede="FlickWise plays the videos on your Mac, <b>MKV, 4K, HDR and 5.1 sound</b> included, right here or on your <b>Chromecast</b>, <b>Apple TV</b> or <b>smart TV</b>. A film with no subtitles in your language? It <b>finds them or makes them</b>, in step with your copy.",
+        cta_note="Free to download. Try FlickWise Pro free for 30 days: casting and AI subtitles, then one purchase. For Macs with Apple silicon.",
+        ai_h2="Subtitles in your language, in step with your film",
+        ai_sub="Choose Get Subtitles. FlickWise looks in the video, then on OpenSubtitles.com, and when there are none in your language, AI makes them: from English subtitles if there are any, otherwise by listening to the dialogue. When they’re ready the new track turns on by itself.",
+        source_new=("Subtitles from the web that are out of step", "Moved into step with your copy"),
+        fact_new="Downloaded subtitles are checked against the dialogue and moved into step, scene by scene, even when only part of the film is out.",
+        screen_new=("Smart TVs", "Samsung, LG, Sony, Philips, Panasonic and other DLNA TVs, with subtitles drawn into the picture."),
+        format_new=("Discs", "DVD and Blu-ray folders (VIDEO_TS, BDMV)"),
+        faq_free=("Is FlickWise free?", "The video player is free, and so is finding subtitles online. FlickWise Pro, one purchase with no subscription, adds casting to Chromecast, Google TV, Apple TV and smart TVs, and AI subtitles. You can try Pro free for 30 days first. If you bought FlickWise before it became free, you already have Pro."),
+        faq_tv=("My TV isn’t on the list. Will it work?", "If it has Chromecast built in or Google TV, or plays DLNA (most Samsung, LG, Sony, Philips and Panasonic smart TVs do), yes. Otherwise a Chromecast or an Apple TV plugged into it works with any TV that has HDMI."),
+        faq_net=("Do AI subtitles need the internet?", "The AI models download once (3.1 GB). When a video has no English subtitles, FlickWise can fetch some from OpenSubtitles.com to translate from, which is faster and more accurate; you can turn that off. The AI itself runs on your Mac, and your videos never leave it."),
+        faq_disc=("Does it play DVDs and Blu-rays?", "Copied DVD and Blu-ray folders (VIDEO_TS, BDMV) play as one film, with their audio and subtitle languages. For a disc image (.iso), double-click it in Finder first and drop the disc that appears. Encrypted discs can’t be played."),
+        get_sub="Free to download. Try Pro free for 30 days, then one purchase unlocks casting and AI subtitles."),
+    "zh-Hant": dict(
+        lede="FlickWise 播放 Mac 上的影片，<b>MKV、4K、HDR、5.1 聲道</b>都可以，在 Mac 上看，或者投放到 <b>Chromecast</b>、<b>Apple TV</b> 或<b>智慧電視</b>。電影沒有你的語言的字幕？它會<b>幫你找到或製作</b>，並且對準你這個版本。",
+        cta_note="免費下載。FlickWise Pro（投放和 AI 字幕）可免費試用 30 天，之後一次購買。適用於 Apple 晶片的 Mac。",
+        ai_h2="你的語言的字幕，對準你的電影",
+        ai_sub="選擇「取得字幕」。FlickWise 先在影片中尋找，再到 OpenSubtitles.com；如果沒有你的語言，就由 AI 製作：有英文字幕就由英文翻譯，沒有就聆聽對白。完成後新字幕會自動開啟。",
+        source_new=("時間不對的網上字幕", "自動對準你的版本"),
+        fact_new="下載的字幕會與對白比對，逐場對準時間；即使只有一部分不對，也會修正。",
+        screen_new=("智慧電視", "Samsung、LG、Sony、Philips、Panasonic 等 DLNA 電視，字幕直接畫進畫面。"),
+        format_new=("光碟", "DVD 及 Blu-ray 資料夾（VIDEO_TS、BDMV）"),
+        faq_free=("FlickWise 是免費的嗎？", "影片播放器免費，網上尋找字幕也免費。FlickWise Pro 一次購買、無需訂閱，加入投放到 Chromecast、Google TV、Apple TV 及智慧電視，以及 AI 字幕。你可以先免費試用 Pro 30 天。如果你在 FlickWise 轉為免費之前已購買，你已經擁有 Pro。"),
+        faq_tv=("我的電視不在列表上，可以用嗎？", "只要內置 Chromecast 或 Google TV，或支援 DLNA（大部分 Samsung、LG、Sony、Philips、Panasonic 智慧電視都支援），就可以。否則，接上 Chromecast 或 Apple TV，任何有 HDMI 的電視都可以用。"),
+        faq_net=("AI 字幕需要上網嗎？", "AI 模型只需下載一次（3.1 GB）。影片沒有英文字幕時，FlickWise 可以從 OpenSubtitles.com 取得英文字幕再翻譯，更快更準確；你可以關閉這個功能。AI 本身在你的 Mac 上運作，你的影片不會離開 Mac。"),
+        faq_disc=("可以播放 DVD 和 Blu-ray 嗎？", "複製下來的 DVD 及 Blu-ray 資料夾（VIDEO_TS、BDMV）會當作一部完整影片播放，並顯示音軌和字幕的語言。光碟映像（.iso）請先在 Finder 按兩下打開，再把出現的光碟拖進來。加密的光碟無法播放。"),
+        get_sub="免費下載。可先免費試用 Pro 30 天，之後一次購買即可解鎖投放和 AI 字幕。"),
+    "zh-Hans": dict(
+        lede="FlickWise 播放 Mac 上的视频，<b>MKV、4K、HDR、5.1 声道</b>都可以，在 Mac 上看，或者投放到 <b>Chromecast</b>、<b>Apple TV</b> 或<b>智能电视</b>。电影没有你的语言的字幕？它会<b>帮你找到或制作</b>，并且对准你这个版本。",
+        cta_note="免费下载。FlickWise Pro（投放和 AI 字幕）可免费试用 30 天，之后一次购买。适用于 Apple 芯片的 Mac。",
+        ai_h2="你的语言的字幕，对准你的电影",
+        ai_sub="选择“获取字幕”。FlickWise 先在视频中查找，再到 OpenSubtitles.com；如果没有你的语言，就由 AI 制作：有英文字幕就由英文翻译，没有就聆听对白。完成后新字幕会自动开启。",
+        source_new=("时间不对的网上字幕", "自动对准你的版本"),
+        fact_new="下载的字幕会与对白比对，逐场对准时间；即使只有一部分不对，也会修正。",
+        screen_new=("智能电视", "Samsung、LG、Sony、Philips、Panasonic 等 DLNA 电视，字幕直接绘制到画面中。"),
+        format_new=("光盘", "DVD 及 Blu-ray 文件夹（VIDEO_TS、BDMV）"),
+        faq_free=("FlickWise 是免费的吗？", "视频播放器免费，在线查找字幕也免费。FlickWise Pro 一次购买、无需订阅，加入投放到 Chromecast、Google TV、Apple TV 及智能电视，以及 AI 字幕。你可以先免费试用 Pro 30 天。如果你在 FlickWise 转为免费之前已购买，你已经拥有 Pro。"),
+        faq_tv=("我的电视不在列表上，可以用吗？", "只要内置 Chromecast 或 Google TV，或支持 DLNA（大部分 Samsung、LG、Sony、Philips、Panasonic 智能电视都支持），就可以。否则，接上 Chromecast 或 Apple TV，任何有 HDMI 的电视都可以用。"),
+        faq_net=("AI 字幕需要联网吗？", "AI 模型只需下载一次（3.1 GB）。视频没有英文字幕时，FlickWise 可以从 OpenSubtitles.com 获取英文字幕再翻译，更快更准确；你可以关闭这个功能。AI 本身在你的 Mac 上运行，你的视频不会离开 Mac。"),
+        faq_disc=("可以播放 DVD 和 Blu-ray 吗？", "复制下来的 DVD 及 Blu-ray 文件夹（VIDEO_TS、BDMV）会作为一部完整影片播放，并显示音轨和字幕的语言。光盘映像（.iso）请先在访达中连按打开，再把出现的光盘拖进来。加密的光盘无法播放。"),
+        get_sub="免费下载。可先免费试用 Pro 30 天，之后一次购买即可解锁投放和 AI 字幕。"),
+    "ja": dict(
+        lede="FlickWise は Mac のビデオを、<b>MKV、4K、HDR、5.1ch</b> もそのまま、この Mac で、または <b>Chromecast</b>、<b>Apple TV</b>、<b>スマートテレビ</b>で再生します。あなたの言語の字幕がない映画も、<b>見つけるか作成</b>して、お手持ちのバージョンにタイミングを合わせます。",
+        cta_note="ダウンロード無料。FlickWise Pro（キャストとAI字幕）は30日間無料で試せ、その後は1回の購入です。Apple シリコン搭載 Mac 用。",
+        ai_h2="あなたの言語の字幕を、映画にぴったり合わせて",
+        ai_sub="「字幕を取得」を選ぶだけ。FlickWise はまずビデオ内、次に OpenSubtitles.com を探し、あなたの言語の字幕がなければ AI が作成します。英語字幕があればそこから翻訳し、なければセリフを聞き取ります。完成すると新しい字幕が自動でオンになります。",
+        source_new=("タイミングがずれたネットの字幕", "お手持ちのバージョンに合わせて補正"),
+        fact_new="ダウンロードした字幕はセリフと照合し、シーンごとにタイミングを合わせます。一部だけずれていても補正します。",
+        screen_new=("スマートテレビ", "Samsung、LG、Sony、Philips、Panasonic などの DLNA 対応テレビ。字幕は映像に描き込まれます。"),
+        format_new=("ディスク", "DVD・Blu-ray のフォルダ（VIDEO_TS、BDMV）"),
+        faq_free=("FlickWiseは無料ですか？", "ビデオプレーヤーとネットでの字幕検索は無料です。FlickWise Pro（1回の購入、サブスクリプションなし）で、Chromecast、Google TV、Apple TV、スマートテレビへのキャストと AI 字幕が使えます。Pro は先に30日間無料で試せます。FlickWise が無料になる前に購入した方は、すでに Pro をお持ちです。"),
+        faq_tv=("自分のテレビが一覧にありません。使えますか？", "Chromecast 内蔵か Google TV、または DLNA 対応（Samsung、LG、Sony、Philips、Panasonic のスマートテレビの多く）なら使えます。それ以外でも、Chromecast か Apple TV をつなげば HDMI のあるテレビで使えます。"),
+        faq_net=("AI字幕にインターネットは必要ですか？", "AIモデルのダウンロードは1回だけ（3.1 GB）です。ビデオに英語字幕がないときは、OpenSubtitles.com から英語字幕を取得して翻訳に使えるので、より速く正確です（オフにもできます）。AI自体は Mac 上で動き、ビデオが Mac の外に出ることはありません。"),
+        faq_disc=("DVD や Blu-ray は再生できますか？", "コピーした DVD・Blu-ray のフォルダ（VIDEO_TS、BDMV）は、音声と字幕の言語付きで1本の映画として再生します。ディスクイメージ（.iso）は、先に Finder でダブルクリックして開き、表示されたディスクをドロップしてください。暗号化されたディスクは再生できません。"),
+        get_sub="ダウンロード無料。Pro は30日間無料で試せ、1回の購入でキャストとAI字幕が使えます。"),
+    "ko": dict(
+        lede="FlickWise는 Mac의 동영상을 <b>MKV, 4K, HDR, 5.1 사운드</b>까지 이 Mac에서, 또는 <b>Chromecast</b>, <b>Apple TV</b>, <b>스마트 TV</b>에서 재생합니다. 내 언어 자막이 없는 영화도 <b>찾거나 만들어</b> 내 영상에 맞춰 줍니다.",
+        cta_note="무료 다운로드. FlickWise Pro(캐스트와 AI 자막)는 30일 동안 무료로 체험한 뒤 1회 구매합니다. Apple 실리콘 Mac용.",
+        ai_h2="내 언어 자막을, 영화에 딱 맞게",
+        ai_sub="자막 가져오기를 선택하세요. FlickWise는 먼저 동영상 안, 그다음 OpenSubtitles.com을 찾아보고, 내 언어 자막이 없으면 AI가 만듭니다. 영어 자막이 있으면 그것을 번역하고, 없으면 대사를 듣습니다. 완성되면 새 자막이 자동으로 켜집니다.",
+        source_new=("타이밍이 맞지 않는 인터넷 자막", "내 영상에 맞게 보정"),
+        fact_new="다운로드한 자막은 대사와 비교해 장면마다 타이밍을 맞춥니다. 일부만 어긋나도 보정합니다.",
+        screen_new=("스마트 TV", "Samsung, LG, Sony, Philips, Panasonic 등 DLNA TV. 자막은 화면에 직접 그려집니다."),
+        format_new=("디스크", "DVD 및 Blu-ray 폴더(VIDEO_TS, BDMV)"),
+        faq_free=("FlickWise는 무료인가요?", "동영상 플레이어와 인터넷 자막 찾기는 무료입니다. FlickWise Pro(1회 구매, 구독 아님)는 Chromecast, Google TV, Apple TV, 스마트 TV로 캐스트하는 기능과 AI 자막을 추가합니다. Pro는 먼저 30일 동안 무료로 체험할 수 있습니다. FlickWise가 무료가 되기 전에 구입했다면 이미 Pro가 있습니다."),
+        faq_tv=("제 TV가 목록에 없어요. 사용할 수 있나요?", "Chromecast 내장이나 Google TV, 또는 DLNA를 지원하면(Samsung, LG, Sony, Philips, Panasonic 스마트 TV 대부분) 사용할 수 있습니다. 그 밖에는 Chromecast나 Apple TV를 연결하면 HDMI가 있는 모든 TV에서 사용할 수 있습니다."),
+        faq_net=("AI 자막에 인터넷이 필요한가요?", "AI 모델은 한 번만 다운로드합니다(3.1 GB). 동영상에 영어 자막이 없으면 FlickWise가 OpenSubtitles.com에서 영어 자막을 가져와 번역에 사용해 더 빠르고 정확합니다(끌 수 있습니다). AI 자체는 Mac에서 실행되며, 동영상은 Mac 밖으로 나가지 않습니다."),
+        faq_disc=("DVD와 Blu-ray도 재생되나요?", "복사한 DVD 및 Blu-ray 폴더(VIDEO_TS, BDMV)는 오디오와 자막 언어와 함께 하나의 영화로 재생됩니다. 디스크 이미지(.iso)는 먼저 Finder에서 이중 클릭해 연 다음, 나타난 디스크를 놓으세요. 암호화된 디스크는 재생할 수 없습니다."),
+        get_sub="무료 다운로드. Pro는 30일 동안 무료로 체험한 뒤 1회 구매로 캐스트와 AI 자막을 사용할 수 있습니다."),
+    "es": dict(
+        lede="FlickWise reproduce los videos de tu Mac, incluso <b>MKV, 4K, HDR y sonido 5.1</b>, aquí mismo o en tu <b>Chromecast</b>, <b>Apple TV</b> o <b>smart TV</b>. ¿Una película sin subtítulos en tu idioma? <b>Los encuentra o los crea</b>, sincronizados con tu copia.",
+        cta_note="Descarga gratis. Prueba FlickWise Pro gratis 30 días: transmisión y subtítulos con IA, y luego un solo pago. Para Mac con chip de Apple.",
+        ai_h2="Subtítulos en tu idioma, sincronizados con tu película",
+        ai_sub="Elige Obtener subtítulos. FlickWise busca en el video, luego en OpenSubtitles.com, y si no hay en tu idioma, la IA los crea: a partir de subtítulos en inglés si los hay, o escuchando los diálogos. Cuando están listos, la nueva pista se activa sola.",
+        source_new=("Subtítulos de internet desfasados", "Sincronizados con tu copia"),
+        fact_new="Los subtítulos descargados se comparan con los diálogos y se sincronizan escena por escena, aunque solo una parte esté desfasada.",
+        screen_new=("Smart TV", "TV DLNA de Samsung, LG, Sony, Philips, Panasonic y otras marcas, con los subtítulos dibujados en la imagen."),
+        format_new=("Discos", "carpetas de DVD y Blu-ray (VIDEO_TS, BDMV)"),
+        faq_free=("¿FlickWise es gratis?", "El reproductor de video es gratis, y buscar subtítulos en internet también. FlickWise Pro, un solo pago sin suscripción, añade la transmisión a Chromecast, Google TV, Apple TV y smart TV, y los subtítulos con IA. Puedes probar Pro gratis 30 días antes. Si compraste FlickWise antes de que fuera gratis, ya tienes Pro."),
+        faq_tv=("Mi TV no está en la lista. ¿Funcionará?", "Si tiene Chromecast integrado o Google TV, o es compatible con DLNA (la mayoría de las smart TV de Samsung, LG, Sony, Philips y Panasonic), sí. Si no, un Chromecast o un Apple TV conectados funcionan con cualquier TV con HDMI."),
+        faq_net=("¿Los subtítulos con IA necesitan internet?", "Los modelos de IA se descargan una vez (3,1 GB). Cuando un video no tiene subtítulos en inglés, FlickWise puede traerlos de OpenSubtitles.com para traducir a partir de ellos, lo que es más rápido y preciso; puedes desactivarlo. La IA funciona en tu Mac y tus videos nunca salen de él."),
+        faq_disc=("¿Reproduce DVD y Blu-ray?", "Las carpetas copiadas de DVD y Blu-ray (VIDEO_TS, BDMV) se reproducen como una sola película, con los idiomas de audio y subtítulos. Para una imagen de disco (.iso), haz doble clic en ella en Finder y suelta el disco que aparece. Los discos cifrados no se pueden reproducir."),
+        get_sub="Descarga gratis. Prueba Pro gratis 30 días; luego un solo pago desbloquea la transmisión y los subtítulos con IA."),
+    "pt": dict(
+        lede="O FlickWise reproduz os vídeos do seu Mac, até <b>MKV, 4K, HDR e som 5.1</b>, aqui mesmo ou no seu <b>Chromecast</b>, <b>Apple TV</b> ou <b>smart TV</b>. Um filme sem legendas no seu idioma? Ele <b>encontra ou cria</b>, sincronizadas com a sua cópia.",
+        cta_note="Download grátis. Experimente o FlickWise Pro grátis por 30 dias: transmissão e legendas com IA, depois um pagamento único. Para Macs com chip da Apple.",
+        ai_h2="Legendas no seu idioma, sincronizadas com o seu filme",
+        ai_sub="Escolha Obter Legendas. O FlickWise procura no vídeo, depois no OpenSubtitles.com, e se não houver no seu idioma, a IA cria: a partir de legendas em inglês, se houver, ou ouvindo os diálogos. Quando ficam prontas, a nova faixa é ativada sozinha.",
+        source_new=("Legendas da internet fora de sincronia", "Sincronizadas com a sua cópia"),
+        fact_new="As legendas baixadas são comparadas com os diálogos e sincronizadas cena a cena, mesmo quando só uma parte está fora.",
+        screen_new=("Smart TVs", "TVs DLNA da Samsung, LG, Sony, Philips, Panasonic e outras marcas, com as legendas desenhadas na imagem."),
+        format_new=("Discos", "pastas de DVD e Blu-ray (VIDEO_TS, BDMV)"),
+        faq_free=("O FlickWise é grátis?", "O player de vídeo é grátis, e procurar legendas na internet também. O FlickWise Pro, pagamento único sem assinatura, adiciona a transmissão para Chromecast, Google TV, Apple TV e smart TVs, e as legendas com IA. Você pode experimentar o Pro grátis por 30 dias antes. Se você comprou o FlickWise antes de ele ficar grátis, já tem o Pro."),
+        faq_tv=("Minha TV não está na lista. Vai funcionar?", "Se ela tiver Chromecast integrado ou Google TV, ou for compatível com DLNA (a maioria das smart TVs Samsung, LG, Sony, Philips e Panasonic), sim. Se não, um Chromecast ou uma Apple TV conectados funcionam com qualquer TV com HDMI."),
+        faq_net=("As legendas com IA precisam de internet?", "Os modelos de IA são baixados uma vez (3,1 GB). Quando um vídeo não tem legendas em inglês, o FlickWise pode buscá-las no OpenSubtitles.com para traduzir a partir delas, o que é mais rápido e preciso; você pode desativar isso. A IA funciona no seu Mac, e seus vídeos nunca saem dele."),
+        faq_disc=("Ele reproduz DVD e Blu-ray?", "Pastas copiadas de DVD e Blu-ray (VIDEO_TS, BDMV) são reproduzidas como um único filme, com os idiomas de áudio e legendas. Para uma imagem de disco (.iso), clique duas vezes nela no Finder e solte o disco que aparecer. Discos criptografados não podem ser reproduzidos."),
+        get_sub="Download grátis. Experimente o Pro grátis por 30 dias; depois, um pagamento único libera a transmissão e as legendas com IA."),
+}
+for _lang, _n in NEW14.items():
+    _t = S[_lang]
+    for _k in ("lede", "cta_note", "ai_h2", "ai_sub", "get_sub"):
+        _t[_k] = _n[_k]
+    _t["sources"] = list(_t["sources"]) + [_n["source_new"]]
+    _t["facts"] = [_n["fact_new"]] + list(_t["facts"])
+    _t["screens"] = [_t["screens"][0], _n["screen_new"]] + list(_t["screens"][1:])
+    _t["formats"] = list(_t["formats"]) + [_n["format_new"]]
+    # FAQ: the "free?", "TV list" and "internet" answers replaced by position of the old question; DVD before the last.
+    _faq = list(_t["faq"])
+    # Same place in every language: 2nd "free?", 3rd "internet?", second to last "my TV?". Each page keeps its own wording of the question.
+    for _i, _key in ((1, "faq_free"), (2, "faq_net"), (len(_faq) - 2, "faq_tv")):
+        _faq[_i] = (_faq[_i][0], _n[_key][1])
+    _faq.insert(len(_faq) - 1, _n["faq_disc"])
+    _t["faq"] = _faq

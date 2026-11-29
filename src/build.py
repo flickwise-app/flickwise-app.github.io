@@ -24,6 +24,8 @@ ICON_PLAY = '<svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden
 ARROW = '<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>'
 SCREEN_ICONS = [
     '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="6" y="9" width="36" height="24" rx="3"/><path d="M18 39h12M24 33v6"/></svg>',
+    # A smart TV (DLNA): a TV with waves above it.
+    '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="15" width="36" height="22" rx="3"/><path d="M18 42h12"/><path d="M18 9a9 9 0 0 1 12 0M21 12a4.5 4.5 0 0 1 6 0"/></svg>',
     '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 32H9a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3h30a3 3 0 0 1 3 3v18a3 3 0 0 1-3 3h-3"/><path d="M24 28l9 12H15z"/></svg>',
     '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="10" width="28" height="19" rx="2"/><path d="M5 35h38l-2 3H7z"/></svg>',
 ]
