@@ -480,6 +480,7 @@ NEW14 = {
         faq_free=("Is FlickWise free?", "The video player is free, and so is finding subtitles online. FlickWise Pro, one purchase with no subscription, adds casting to Chromecast, Google TV, Apple TV and smart TVs, and AI subtitles. You can try Pro free for 30 days first. If you bought FlickWise before it became free, you already have Pro."),
         faq_tv=("My TV isn’t on the list. Will it work?", "If it has Chromecast built in or Google TV, or plays DLNA (most Samsung, LG, Sony, Philips and Panasonic smart TVs do), yes. Otherwise a Chromecast or an Apple TV plugged into it works with any TV that has HDMI."),
         faq_net=("Do AI subtitles need the internet?", "The AI models download once (3.1 GB). When a video has no English subtitles, FlickWise can fetch some from OpenSubtitles.com to translate from, which is faster and more accurate; you can turn that off. The AI itself runs on your Mac, and your videos never leave it."),
+        faq_fire=('Does it work with Amazon Fire TV?', 'Fire TV has no Chromecast, AirPlay or DLNA built in. A receiver app from the Amazon Appstore, such as AirScreen, can add them: open it on the Fire TV, and the Fire TV can then appear in FlickWise’s “Cast to” as a Chromecast or a DLNA TV (FlickWise Pro). We haven’t tested every receiver app, and some limit what their free version does.'),
         faq_disc=("Does it play DVDs and Blu-rays?", "Copied DVD and Blu-ray folders (VIDEO_TS, BDMV) play as one film, with their audio and subtitle languages. A DVD of TV episodes lists each episode. For a disc image (.iso), double-click it in Finder first and drop the disc that appears. Encrypted discs can’t be played."),
         get_sub="Free to download. Try Pro free for 30 days, then one purchase unlocks casting and AI subtitles."),
     "zh-Hant": dict(
@@ -494,6 +495,7 @@ NEW14 = {
         faq_free=("FlickWise 是免費的嗎？", "影片播放器免費，網上尋找字幕也免費。FlickWise Pro 一次購買、無需訂閱，加入投放到 Chromecast、Google TV、Apple TV 及智慧電視，以及 AI 字幕。你可以先免費試用 Pro 30 天。如果你在 FlickWise 轉為免費之前已購買，你已經擁有 Pro。"),
         faq_tv=("我的電視不在列表上，可以用嗎？", "只要內置 Chromecast 或 Google TV，或支援 DLNA（大部分 Samsung、LG、Sony、Philips、Panasonic 智慧電視都支援），就可以。否則，接上 Chromecast 或 Apple TV，任何有 HDMI 的電視都可以用。"),
         faq_net=("AI 字幕需要上網嗎？", "AI 模型只需下載一次（3.1 GB）。影片沒有英文字幕時，FlickWise 可以從 OpenSubtitles.com 取得英文字幕再翻譯，更快更準確；你可以關閉這個功能。AI 本身在你的 Mac 上運作，你的影片不會離開 Mac。"),
+        faq_fire=('可以配合 Amazon Fire TV 使用嗎？', 'Fire TV 本身沒有 Chromecast、AirPlay 或 DLNA。在 Amazon Appstore 安裝接收器 app（例如 AirScreen）就可以加上：在 Fire TV 打開它，Fire TV 便可能以 Chromecast 或 DLNA 電視的身分出現在 FlickWise 的「投放到」（FlickWise Pro）。我們未有逐一測試所有接收器 app，而部分 app 的免費版有使用限制。'),
         faq_disc=("可以播放 DVD 和 Blu-ray 嗎？", "複製下來的 DVD 及 Blu-ray 資料夾（VIDEO_TS、BDMV）會當作一部完整影片播放，並顯示音軌和字幕的語言；劇集 DVD 會逐集列出。光碟映像（.iso）請先在 Finder 按兩下打開，再把出現的光碟拖進來。加密的光碟無法播放。"),
         get_sub="免費下載。可先免費試用 Pro 30 天，之後一次購買即可解鎖投放和 AI 字幕。"),
     "zh-Hans": dict(
@@ -508,6 +510,7 @@ NEW14 = {
         faq_free=("FlickWise 是免费的吗？", "视频播放器免费，在线查找字幕也免费。FlickWise Pro 一次购买、无需订阅，加入投放到 Chromecast、Google TV、Apple TV 及智能电视，以及 AI 字幕。你可以先免费试用 Pro 30 天。如果你在 FlickWise 转为免费之前已购买，你已经拥有 Pro。"),
         faq_tv=("我的电视不在列表上，可以用吗？", "只要内置 Chromecast 或 Google TV，或支持 DLNA（大部分 Samsung、LG、Sony、Philips、Panasonic 智能电视都支持），就可以。否则，接上 Chromecast 或 Apple TV，任何有 HDMI 的电视都可以用。"),
         faq_net=("AI 字幕需要联网吗？", "AI 模型只需下载一次（3.1 GB）。视频没有英文字幕时，FlickWise 可以从 OpenSubtitles.com 获取英文字幕再翻译，更快更准确；你可以关闭这个功能。AI 本身在你的 Mac 上运行，你的视频不会离开 Mac。"),
+        faq_fire=('可以配合 Amazon Fire TV 使用吗？', 'Fire TV 本身没有 Chromecast、AirPlay 或 DLNA。在 Amazon Appstore 安装接收器 app（例如 AirScreen）就可以加上：在 Fire TV 打开它，Fire TV 便可能以 Chromecast 或 DLNA 电视的身份出现在 FlickWise 的“投放到”中（FlickWise Pro）。我们没有逐一测试所有接收器 app，部分 app 的免费版有使用限制。'),
         faq_disc=("可以播放 DVD 和 Blu-ray 吗？", "复制下来的 DVD 及 Blu-ray 文件夹（VIDEO_TS、BDMV）会作为一部完整影片播放，并显示音轨和字幕的语言；剧集 DVD 会逐集列出。光盘映像（.iso）请先在访达中连按打开，再把出现的光盘拖进来。加密的光盘无法播放。"),
         get_sub="免费下载。可先免费试用 Pro 30 天，之后一次购买即可解锁投放和 AI 字幕。"),
     "ja": dict(
@@ -522,6 +525,7 @@ NEW14 = {
         faq_free=("FlickWiseは無料ですか？", "ビデオプレーヤーとネットでの字幕検索は無料です。FlickWise Pro（1回の購入、サブスクリプションなし）で、Chromecast、Google TV、Apple TV、スマートテレビへのキャストと AI 字幕が使えます。Pro は先に30日間無料で試せます。FlickWise が無料になる前に購入した方は、すでに Pro をお持ちです。"),
         faq_tv=("自分のテレビが一覧にありません。使えますか？", "Chromecast 内蔵か Google TV、または DLNA 対応（Samsung、LG、Sony、Philips、Panasonic のスマートテレビの多く）なら使えます。それ以外でも、Chromecast か Apple TV をつなげば HDMI のあるテレビで使えます。"),
         faq_net=("AI字幕にインターネットは必要ですか？", "AIモデルのダウンロードは1回だけ（3.1 GB）です。ビデオに英語字幕がないときは、OpenSubtitles.com から英語字幕を取得して翻訳に使えるので、より速く正確です（オフにもできます）。AI自体は Mac 上で動き、ビデオが Mac の外に出ることはありません。"),
+        faq_fire=('Amazon Fire TV で使えますか？', 'Fire TV には Chromecast、AirPlay、DLNA が内蔵されていません。Amazon アプリストアのレシーバーアプリ（AirScreen など）で追加できます。Fire TV でアプリを開くと、FlickWise の「キャスト先」に Chromecast や DLNA テレビとして表示される場合があります（FlickWise Pro）。すべてのレシーバーアプリを試したわけではなく、無料版に制限があるアプリもあります。'),
         faq_disc=("DVD や Blu-ray は再生できますか？", "コピーした DVD・Blu-ray のフォルダ（VIDEO_TS、BDMV）は、音声と字幕の言語付きで1本の映画として再生します。ドラマの DVD は話ごとに並びます。ディスクイメージ（.iso）は、先に Finder でダブルクリックして開き、表示されたディスクをドロップしてください。暗号化されたディスクは再生できません。"),
         get_sub="ダウンロード無料。Pro は30日間無料で試せ、1回の購入でキャストとAI字幕が使えます。"),
     "ko": dict(
@@ -536,6 +540,7 @@ NEW14 = {
         faq_free=("FlickWise는 무료인가요?", "동영상 플레이어와 인터넷 자막 찾기는 무료입니다. FlickWise Pro(1회 구매, 구독 아님)는 Chromecast, Google TV, Apple TV, 스마트 TV로 캐스트하는 기능과 AI 자막을 추가합니다. Pro는 먼저 30일 동안 무료로 체험할 수 있습니다. FlickWise가 무료가 되기 전에 구입했다면 이미 Pro가 있습니다."),
         faq_tv=("제 TV가 목록에 없어요. 사용할 수 있나요?", "Chromecast 내장이나 Google TV, 또는 DLNA를 지원하면(Samsung, LG, Sony, Philips, Panasonic 스마트 TV 대부분) 사용할 수 있습니다. 그 밖에는 Chromecast나 Apple TV를 연결하면 HDMI가 있는 모든 TV에서 사용할 수 있습니다."),
         faq_net=("AI 자막에 인터넷이 필요한가요?", "AI 모델은 한 번만 다운로드합니다(3.1 GB). 동영상에 영어 자막이 없으면 FlickWise가 OpenSubtitles.com에서 영어 자막을 가져와 번역에 사용해 더 빠르고 정확합니다(끌 수 있습니다). AI 자체는 Mac에서 실행되며, 동영상은 Mac 밖으로 나가지 않습니다."),
+        faq_fire=('Amazon Fire TV에서도 되나요?', 'Fire TV에는 Chromecast, AirPlay, DLNA가 내장되어 있지 않습니다. Amazon 앱스토어의 수신 앱(예: AirScreen)으로 추가할 수 있습니다. Fire TV에서 앱을 열면 FlickWise의 ‘캐스트 대상’에 Chromecast나 DLNA TV로 나타날 수 있습니다(FlickWise Pro). 모든 수신 앱을 시험해 본 것은 아니며, 무료 버전에 제한이 있는 앱도 있습니다.'),
         faq_disc=("DVD와 Blu-ray도 재생되나요?", "복사한 DVD 및 Blu-ray 폴더(VIDEO_TS, BDMV)는 오디오와 자막 언어와 함께 하나의 영화로 재생됩니다. 드라마 DVD는 회차별로 나열됩니다. 디스크 이미지(.iso)는 먼저 Finder에서 이중 클릭해 연 다음, 나타난 디스크를 놓으세요. 암호화된 디스크는 재생할 수 없습니다."),
         get_sub="무료 다운로드. Pro는 30일 동안 무료로 체험한 뒤 1회 구매로 캐스트와 AI 자막을 사용할 수 있습니다."),
     "es": dict(
@@ -550,6 +555,7 @@ NEW14 = {
         faq_free=("¿FlickWise es gratis?", "El reproductor de video es gratis, y buscar subtítulos en internet también. FlickWise Pro, un solo pago sin suscripción, añade la transmisión a Chromecast, Google TV, Apple TV y smart TV, y los subtítulos con IA. Puedes probar Pro gratis 30 días antes. Si compraste FlickWise antes de que fuera gratis, ya tienes Pro."),
         faq_tv=("Mi TV no está en la lista. ¿Funcionará?", "Si tiene Chromecast integrado o Google TV, o es compatible con DLNA (la mayoría de las smart TV de Samsung, LG, Sony, Philips y Panasonic), sí. Si no, un Chromecast o un Apple TV conectados funcionan con cualquier TV con HDMI."),
         faq_net=("¿Los subtítulos con IA necesitan internet?", "Los modelos de IA se descargan una vez (3,1 GB). Cuando un video no tiene subtítulos en inglés, FlickWise puede traerlos de OpenSubtitles.com para traducir a partir de ellos, lo que es más rápido y preciso; puedes desactivarlo. La IA funciona en tu Mac y tus videos nunca salen de él."),
+        faq_fire=('¿Funciona con Amazon Fire TV?', 'Fire TV no trae Chromecast, AirPlay ni DLNA. Una app receptora de la Amazon Appstore, como AirScreen, puede añadirlos: ábrela en el Fire TV y este podrá aparecer en "Transmitir a" de FlickWise como un Chromecast o una TV DLNA (FlickWise Pro). No hemos probado todas las apps receptoras, y algunas limitan su versión gratuita.'),
         faq_disc=("¿Reproduce DVD y Blu-ray?", "Las carpetas copiadas de DVD y Blu-ray (VIDEO_TS, BDMV) se reproducen como una sola película, con los idiomas de audio y subtítulos. Un DVD de series muestra cada episodio. Para una imagen de disco (.iso), haz doble clic en ella en Finder y suelta el disco que aparece. Los discos cifrados no se pueden reproducir."),
         get_sub="Descarga gratis. Prueba Pro gratis 30 días; luego un solo pago desbloquea la transmisión y los subtítulos con IA."),
     "pt": dict(
@@ -564,6 +570,7 @@ NEW14 = {
         faq_free=("O FlickWise é grátis?", "O player de vídeo é grátis, e procurar legendas na internet também. O FlickWise Pro, pagamento único sem assinatura, adiciona a transmissão para Chromecast, Google TV, Apple TV e smart TVs, e as legendas com IA. Você pode experimentar o Pro grátis por 30 dias antes. Se você comprou o FlickWise antes de ele ficar grátis, já tem o Pro."),
         faq_tv=("Minha TV não está na lista. Vai funcionar?", "Se ela tiver Chromecast integrado ou Google TV, ou for compatível com DLNA (a maioria das smart TVs Samsung, LG, Sony, Philips e Panasonic), sim. Se não, um Chromecast ou uma Apple TV conectados funcionam com qualquer TV com HDMI."),
         faq_net=("As legendas com IA precisam de internet?", "Os modelos de IA são baixados uma vez (3,1 GB). Quando um vídeo não tem legendas em inglês, o FlickWise pode buscá-las no OpenSubtitles.com para traduzir a partir delas, o que é mais rápido e preciso; você pode desativar isso. A IA funciona no seu Mac, e seus vídeos nunca saem dele."),
+        faq_fire=('Funciona com o Amazon Fire TV?', 'O Fire TV não tem Chromecast, AirPlay nem DLNA integrados. Um app receptor da Amazon Appstore, como o AirScreen, pode adicioná-los: abra-o no Fire TV, e ele poderá aparecer em "Transmitir para" do FlickWise como um Chromecast ou uma TV DLNA (FlickWise Pro). Não testamos todos os apps receptores, e alguns limitam a versão gratuita.'),
         faq_disc=("Ele reproduz DVD e Blu-ray?", "Pastas copiadas de DVD e Blu-ray (VIDEO_TS, BDMV) são reproduzidas como um único filme, com os idiomas de áudio e legendas. Um DVD de série mostra cada episódio. Para uma imagem de disco (.iso), clique duas vezes nela no Finder e solte o disco que aparecer. Discos criptografados não podem ser reproduzidos."),
         get_sub="Download grátis. Experimente o Pro grátis por 30 dias; depois, um pagamento único libera a transmissão e as legendas com IA."),
 }
@@ -580,5 +587,6 @@ for _lang, _n in NEW14.items():
     # Same place in every language: 2nd "free?", 3rd "internet?", second to last "my TV?". Each page keeps its own wording of the question.
     for _i, _key in ((1, "faq_free"), (2, "faq_net"), (len(_faq) - 2, "faq_tv")):
         _faq[_i] = (_faq[_i][0], _n[_key][1])
+    _faq.insert(len(_faq) - 1, _n["faq_fire"])   # after "my TV?"
     _faq.insert(len(_faq) - 1, _n["faq_disc"])
     _t["faq"] = _faq
