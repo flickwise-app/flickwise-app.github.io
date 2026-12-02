@@ -154,6 +154,7 @@ p { margin: 0 0 14px; }
 .facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .facts li { padding-left: 26px; position: relative; }
 .facts li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 12px; height: 7px; border-left: 2.5px solid var(--sun); border-bottom: 2.5px solid var(--sun); transform: rotate(-45deg); }
+.facts + .small { margin-top: 20px; }
 
 /* The player */
 .wide { margin: 34px 0 0; }

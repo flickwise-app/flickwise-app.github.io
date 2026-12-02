@@ -590,3 +590,114 @@ for _lang, _n in NEW14.items():
     _faq.insert(len(_faq) - 1, _n["faq_fire"])   # after "my TV?"
     _faq.insert(len(_faq) - 1, _n["faq_disc"])
     _t["faq"] = _faq
+
+
+# ---- 1.4.2: timeline preview, chapters, bookmarks, Playback History, next episode, two subtitles, own subtitle files,
+# sound timing and volume, picture shape, trackpad gestures ----
+NEW142 = {
+    "en": dict(
+        keys=[("See before you skip", "Rest the pointer on the timeline to see the picture at that spot, then click to go to that exact second, in full screen too. Skipping is quicker, and the picture follows as you drag."),
+              ("Chapters", "Go to the next or previous chapter, or pick one from the chapter menu, in MKV and MP4 files, DVDs and Blu-rays."),
+              ("Full screen, Picture in Picture, Float on Top", "Controls fade away and move where you like. Play from 0.5× to 2×, with subtitles in Picture in Picture too."),
+              ("Every subtitle file", "Inside the video or next to it, Chinese in any encoding. Add your own .srt, .ass, .ssa, .vtt or .sub from the Subtitles menu or drop it on the window, and export subtitles as .srt."),
+              ("Two subtitles at once", "Chinese and English together, for example. Set the size, outline and box, fix the timing, and put them lower, higher or in the black bar under the picture."),
+              ("Sound in step, and louder", "Fix sound that’s out of step with the picture, turn the volume up to 300%, and even out quiet dialogue."),
+              ("The picture the way you like it", "Change the aspect ratio, crop, fill the window or rotate when you watch on your Mac."),
+              ("Trackpad and mouse", "Scroll on the picture for volume and swipe sideways to skip. Pinch for full screen, double-tap with two fingers to fill the window, and turn two fingers to rotate."),
+              ("Shortcuts and media keys", "<kbd>⌥⌘S</kbd> saves a still with the subtitle in it. Play, pause and skip from your keyboard, AirPods or Control Center.")],
+        series_facts=["Open one episode and the next one from the same folder joins the playlist.",
+                      "Playback History (<kbd>⌘Y</kbd>) shows a picture of each video, where you stopped and when.",
+                      "Press <kbd>⌘B</kbd> to bookmark a moment, or press firmly on the picture with a trackpad (Force Click)."],
+        faq_own=("Can I use my own subtitle file?", "Yes. Add a .srt, .ass, .ssa, .vtt or .sub file from the Subtitles menu, or drop it on the window. You can also export subtitles as .srt, and subtitles you keep show up in Finder named after the film.")),
+    "zh-Hant": dict(
+        keys=[("先看畫面，再跳過去", "把指標停在時間軸上，就能看到該處的畫面，按一下即可跳到那一秒，全螢幕時也可以。跳轉更快，拖動時間軸時畫面亦會跟著走。"),
+              ("章節", "MKV 和 MP4 檔案、DVD 及 Blu-ray 都可以跳到上一章或下一章，或從章節選單選擇。"),
+              ("全螢幕、畫中畫、置頂", "控制列會自動隱藏，亦可以隨意移位。播放速度 0.5× 至 2×，畫中畫同樣顯示字幕。"),
+              ("各種字幕檔", "影片內置或放在旁邊，任何編碼的中文都讀得到。可從「字幕」選單加入自己的 .srt、.ass、.ssa、.vtt 或 .sub，或直接拖到視窗上，亦可把字幕匯出為 .srt。"),
+              ("同時顯示兩種字幕", "例如中文加英文。大小、描邊、底色都可以調，時間亦可以校正，位置可以放低、放高，或放在畫面下方的黑邊。"),
+              ("聲音對準畫面，更大聲", "聲音和畫面不同步時可以調整，音量最高可加大至 300%，亦可以平衡音量，讓輕聲的對白更清楚。"),
+              ("畫面隨你調", "在 Mac 上觀看時，可以更改畫面比例、裁切、填滿視窗或旋轉。"),
+              ("觸控板和滑鼠", "在畫面上捲動可調整音量，左右滑動可前後跳。雙指捏合進入全螢幕，雙指點兩下填滿視窗，雙指轉動即可旋轉。"),
+              ("快捷鍵和媒體鍵", "<kbd>⌥⌘S</kbd> 連字幕一起截圖。用鍵盤、AirPods 或控制中心播放、暫停及跳集。")],
+        series_facts=["打開其中一集，同一資料夾的下一集會自動加入播放清單。",
+                      "播放記錄（<kbd>⌘Y</kbd>）列出每段影片的畫面、看到哪裡和甚麼時候看過。",
+                      "按 <kbd>⌘B</kbd> 加入書籤；使用觸控板時，在畫面上用力按一下也可以。"],
+        faq_own=("可以使用自己的字幕檔嗎？", "可以。從「字幕」選單加入 .srt、.ass、.ssa、.vtt 或 .sub 檔，或直接拖到視窗上。字幕亦可以匯出為 .srt，保留下來的字幕會以電影名稱顯示在 Finder 中。")),
+    "zh-Hans": dict(
+        keys=[("先看画面，再跳过去", "把指针停在时间轴上，就能看到该处的画面，点按一下即可跳到那一秒，全屏时也可以。跳转更快，拖动时间轴时画面也会跟着走。"),
+              ("章节", "MKV 和 MP4 文件、DVD 及 Blu-ray 都可以跳到上一章或下一章，或从章节菜单中选择。"),
+              ("全屏、画中画、置顶", "控制栏会自动隐藏，也可以随意移动位置。播放速度 0.5× 至 2×，画中画同样显示字幕。"),
+              ("各种字幕文件", "视频内置或放在旁边，任何编码的中文都能读取。可从“字幕”菜单添加自己的 .srt、.ass、.ssa、.vtt 或 .sub，或直接拖到窗口上，也可以把字幕导出为 .srt。"),
+              ("同时显示两种字幕", "例如中文加英文。大小、描边、底色都可以调，时间也可以校正，位置可以放低、放高，或放在画面下方的黑边。"),
+              ("声音对准画面，更大声", "声音和画面不同步时可以调整，音量最高可增大到 300%，还可以平衡音量，让轻声的对白更清楚。"),
+              ("画面随你调", "在 Mac 上观看时，可以更改画面比例、裁剪、填满窗口或旋转。"),
+              ("触控板和鼠标", "在画面上滚动可调整音量，左右轻扫可前后跳转。双指捏合进入全屏，双指轻点两下填满窗口，双指旋转即可旋转画面。"),
+              ("快捷键和媒体键", "<kbd>⌥⌘S</kbd> 连字幕一起截图。用键盘、AirPods 或控制中心播放、暂停及跳集。")],
+        series_facts=["打开其中一集，同一文件夹的下一集会自动加入播放列表。",
+                      "播放记录（<kbd>⌘Y</kbd>）列出每个视频的画面、看到哪里和什么时候看过。",
+                      "按 <kbd>⌘B</kbd> 添加书签；使用触控板时，在画面上用力点按也可以。"],
+        faq_own=("可以使用自己的字幕文件吗？", "可以。从“字幕”菜单添加 .srt、.ass、.ssa、.vtt 或 .sub 文件，或直接拖到窗口上。字幕也可以导出为 .srt，保留下来的字幕会以电影名称显示在访达中。")),
+    "ja": dict(
+        keys=[("見てから移動", "タイムラインにポインタを置くとその位置の映像が見え、クリックすればその秒にぴったり移動します。フルスクリーンでも使えます。スキップはより速く、ドラッグ中も映像がついてきます。"),
+              ("チャプター", "MKV・MP4 ファイル、DVD、Blu-ray で、次や前のチャプターへ移動したり、チャプターメニューから選んだりできます。"),
+              ("フルスクリーン、ピクチャ・イン・ピクチャ、最前面", "コントロールは自動で消え、好きな位置に動かせます。0.5×から2×まで。ピクチャ・イン・ピクチャでも字幕が出ます。"),
+              ("あらゆる字幕ファイル", "ビデオ内蔵でも横に置いたファイルでも。中国語はどの文字コードでも読めます。手持ちの .srt、.ass、.ssa、.vtt、.sub を「字幕」メニューから追加するか、ウインドウにドロップ。字幕は .srt で書き出せます。"),
+              ("字幕を2つ同時に", "たとえば中国語と英語を一緒に。サイズ、縁取り、背景、タイミングを調整でき、位置は低め、高め、または映像の下の黒い帯の中に置けます。"),
+              ("音ずれを直して、もっと大きく", "映像とずれた音を合わせ、音量は最大300%まで。小さな台詞も聞き取りやすく音量をならします。"),
+              ("映像を好みの形に", "Mac で観るときは、アスペクト比、クロップ、ウインドウいっぱいに表示、回転を選べます。"),
+              ("トラックパッドとマウス", "映像の上でスクロールすると音量、横にスワイプでスキップ。ピンチでフルスクリーン、2本指でダブルタップするとウインドウいっぱいに、2本指を回すと回転します。"),
+              ("ショートカットとメディアキー", "<kbd>⌥⌘S</kbd>で字幕ごと静止画を保存。キーボード、AirPods、コントロールセンターから再生、一時停止、スキップ。")],
+        series_facts=["1話を開くと、同じフォルダの次の話がプレイリストに加わります。",
+                      "再生履歴（<kbd>⌘Y</kbd>）には、各ビデオの画像、止めた位置、観た日時が並びます。",
+                      "<kbd>⌘B</kbd>でブックマーク。トラックパッドなら映像を強めのクリックでも追加できます。"],
+        faq_own=("自分の字幕ファイルは使えますか？", "はい。.srt、.ass、.ssa、.vtt、.sub ファイルを「字幕」メニューから追加するか、ウインドウにドロップしてください。字幕は .srt で書き出すこともでき、保存した字幕は映画の名前で Finder に表示されます。")),
+    "ko": dict(
+        keys=[("보고 나서 이동", "타임라인에 포인터를 올리면 그 위치의 화면이 보이고, 클릭하면 정확히 그 초로 이동합니다. 전체 화면에서도 됩니다. 건너뛰기가 더 빨라졌고, 드래그하는 동안 화면이 따라옵니다."),
+              ("챕터", "MKV와 MP4 파일, DVD, Blu-ray에서 다음 또는 이전 챕터로 이동하거나 챕터 메뉴에서 고를 수 있습니다."),
+              ("전체 화면, PIP, 항상 위에", "컨트롤은 저절로 사라지고 원하는 곳으로 옮길 수 있습니다. 0.5×부터 2×까지. PIP에서도 자막이 나옵니다."),
+              ("모든 자막 파일", "동영상 내장이든 옆에 둔 파일이든. 중국어는 어떤 인코딩이든 읽습니다. 가지고 있는 .srt, .ass, .ssa, .vtt, .sub를 자막 메뉴에서 추가하거나 창에 끌어 놓고, 자막을 .srt로 내보낼 수 있습니다."),
+              ("자막 두 개를 동시에", "예를 들어 중국어와 영어를 함께. 크기, 테두리, 배경, 타이밍을 조정하고, 위치는 낮게, 높게, 또는 화면 아래 검은 띠에 둘 수 있습니다."),
+              ("소리는 맞게, 더 크게", "화면과 어긋난 소리를 맞추고, 음량을 최대 300%까지 키우고, 작은 대사도 잘 들리게 음량을 고르게 합니다."),
+              ("원하는 모양의 화면", "Mac에서 볼 때 화면 비율, 자르기, 창 채우기, 회전을 바꿀 수 있습니다."),
+              ("트랙패드와 마우스", "화면 위에서 스크롤하면 음량, 옆으로 쓸어 넘기면 건너뛰기. 핀치하면 전체 화면, 두 손가락으로 두 번 탭하면 창 채우기, 두 손가락을 돌리면 회전합니다."),
+              ("단축키와 미디어 키", "<kbd>⌥⌘S</kbd>로 자막까지 포함한 정지 화면을 저장합니다. 키보드, AirPods, 제어 센터에서 재생, 일시 정지, 건너뛰기.")],
+        series_facts=["한 화를 열면 같은 폴더의 다음 화가 재생 목록에 추가됩니다.",
+                      "재생 기록(<kbd>⌘Y</kbd>)에서 동영상마다 화면, 멈춘 위치, 본 시각을 볼 수 있습니다.",
+                      "<kbd>⌘B</kbd>로 책갈피를 추가하고, 트랙패드에서는 화면을 강하게 클릭해도 됩니다."],
+        faq_own=("내 자막 파일을 쓸 수 있나요?", "네. 자막 메뉴에서 .srt, .ass, .ssa, .vtt, .sub 파일을 추가하거나 창에 끌어 놓으세요. 자막을 .srt로 내보낼 수도 있고, 보관한 자막은 영화 이름으로 Finder에 표시됩니다.")),
+    "es": dict(
+        keys=[("Mira antes de saltar", "Deja el puntero sobre la línea de tiempo para ver la imagen en ese punto y haz clic para ir a ese segundo exacto, también a pantalla completa. Saltar es más rápido y la imagen te sigue mientras arrastras."),
+              ("Capítulos", "Ve al capítulo siguiente o anterior, o elige uno en el menú de capítulos, en archivos MKV y MP4, DVD y Blu-ray."),
+              ("Pantalla completa, imagen en imagen, siempre visible", "Los controles se ocultan solos y puedes moverlos donde quieras. De 0,5× a 2×, con subtítulos también en imagen en imagen."),
+              ("Cualquier archivo de subtítulos", "Dentro del video o junto a él, chino en cualquier codificación. Añade tu propio .srt, .ass, .ssa, .vtt o .sub desde el menú Subtítulos o suéltalo en la ventana, y exporta subtítulos como .srt."),
+              ("Dos subtítulos a la vez", "Chino e inglés juntos, por ejemplo. Ajusta el tamaño, el contorno, el fondo y el tiempo, y ponlos más abajo, más arriba o en la franja negra bajo la imagen."),
+              ("Sonido a tiempo, y más fuerte", "Corrige el sonido que va desfasado de la imagen, sube el volumen hasta el 300 % y empareja los diálogos que se oyen bajos."),
+              ("La imagen como te gusta", "Cambia la relación de aspecto, recorta, llena la ventana o gira la imagen cuando ves en tu Mac."),
+              ("Trackpad y mouse", "Desplázate sobre la imagen para el volumen y desliza de lado para saltar. Pellizca para pantalla completa, toca dos veces con dos dedos para llenar la ventana y gira dos dedos para rotar."),
+              ("Atajos y teclas multimedia", "<kbd>⌥⌘S</kbd> guarda una captura con el subtítulo. Reproduce, pausa y salta desde el teclado, los AirPods o el Centro de control.")],
+        series_facts=["Abre un episodio y el siguiente de la misma carpeta se añade a la lista.",
+                      "El historial de reproducción (<kbd>⌘Y</kbd>) muestra una imagen de cada video, dónde te quedaste y cuándo.",
+                      "Pulsa <kbd>⌘B</kbd> para marcar un momento, o haz clic fuerte sobre la imagen con el trackpad."],
+        faq_own=("¿Puedo usar mi propio archivo de subtítulos?", "Sí. Añade un archivo .srt, .ass, .ssa, .vtt o .sub desde el menú Subtítulos, o suéltalo en la ventana. También puedes exportar subtítulos como .srt, y los subtítulos que guardas aparecen en el Finder con el nombre de la película.")),
+    "pt": dict(
+        keys=[("Veja antes de pular", "Pare o ponteiro na linha do tempo para ver a imagem naquele ponto e clique para ir exatamente àquele segundo, também em tela cheia. Pular ficou mais rápido, e a imagem acompanha enquanto você arrasta."),
+              ("Capítulos", "Vá para o capítulo seguinte ou anterior, ou escolha um no menu de capítulos, em arquivos MKV e MP4, DVD e Blu-ray."),
+              ("Tela cheia, Picture in Picture, sempre no topo", "Os controles somem sozinhos e você pode movê-los para onde quiser. De 0,5× a 2×, com legendas também no Picture in Picture."),
+              ("Qualquer arquivo de legenda", "Dentro do vídeo ou ao lado dele, chinês em qualquer codificação. Adicione seu próprio .srt, .ass, .ssa, .vtt ou .sub pelo menu Legendas ou solte-o na janela, e exporte legendas como .srt."),
+              ("Duas legendas ao mesmo tempo", "Chinês e inglês juntos, por exemplo. Ajuste o tamanho, o contorno, o fundo e o tempo, e coloque-as mais abaixo, mais acima ou na faixa preta sob a imagem."),
+              ("Som no tempo certo, e mais alto", "Corrija o som fora de sincronia com a imagem, aumente o volume até 300% e equilibre diálogos baixos."),
+              ("A imagem do seu jeito", "Mude a proporção, corte, preencha a janela ou gire a imagem quando assiste no Mac."),
+              ("Trackpad e mouse", "Role sobre a imagem para o volume e deslize para o lado para pular. Faça pinça para tela cheia, toque duas vezes com dois dedos para preencher a janela e gire dois dedos para rotacionar."),
+              ("Atalhos e teclas de mídia", "<kbd>⌥⌘S</kbd> salva uma imagem com a legenda. Reproduza, pause e pule pelo teclado, AirPods ou Central de Controle.")],
+        series_facts=["Abra um episódio e o próximo da mesma pasta entra na lista.",
+                      "O Histórico de reprodução (<kbd>⌘Y</kbd>) mostra uma imagem de cada vídeo, onde você parou e quando.",
+                      "Pressione <kbd>⌘B</kbd> para marcar um momento, ou faça um clique forte na imagem com o trackpad."],
+        faq_own=("Posso usar meu próprio arquivo de legenda?", "Sim. Adicione um arquivo .srt, .ass, .ssa, .vtt ou .sub pelo menu Legendas, ou solte-o na janela. Você também pode exportar legendas como .srt, e as legendas que você guarda aparecem no Finder com o nome do filme.")),
+}
+for _lang, _n in NEW142.items():
+    _t = S[_lang]
+    _t["keys"] = _n["keys"]
+    _t["series_facts"] = "".join(f"<li>{f}</li>" for f in _n["series_facts"])
+    _faq = list(_t["faq"])
+    _faq.insert(4, _n["faq_own"])   # after "How long do AI subtitles take?" (same place in every language)
+    _t["faq"] = _faq
