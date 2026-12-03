@@ -76,7 +76,7 @@ S["en"] = dict(
          ("My TV isn’t on the list. Will it work?", "If it has Chromecast built in or Google TV, yes. Otherwise a Chromecast or an Apple TV plugged into it works with any TV that has HDMI."),
          ("Where can I get it?", "On the Mac App Store, in every country except those in the European Union.")],
     get_h2="Get FlickWise", get_sub="Free to download. One purchase unlocks casting and AI subtitles.",
-    privacy="Privacy Policy", support="Support: au_howard@yahoo.com.hk",
+    privacy="Privacy Policy", support="Support: bomapphelp@gmail.com",
     trademarks="Chromecast and Google TV are trademarks of Google LLC. FlickWise is not affiliated with or endorsed by Google. Apple TV, AirPlay and Mac are trademarks of Apple Inc. Dolby, Dolby Vision and Dolby Digital are trademarks of Dolby Laboratories. FlickWise uses FFmpeg under the LGPL.",
     film_note="The film in the pictures, The Long Coast, was drawn for FlickWise.",
 )
@@ -140,7 +140,7 @@ S["zh-Hant"] = dict(
          ("我的電視不在列表上，可以用嗎？", "如果電視內置 Chromecast 或 Google TV，就可以。否則接上一部 Chromecast 或 Apple TV，任何有 HDMI 的電視都可以用。"),
          ("在哪裡可以下載？", "Mac App Store，歐盟以外的所有國家及地區都有售。")],
     get_h2="下載 FlickWise", get_sub="免費下載，一次購買解鎖投放和 AI 字幕。",
-    privacy="私隱政策", support="支援：au_howard@yahoo.com.hk",
+    privacy="私隱政策", support="支援：bomapphelp@gmail.com",
     trademarks="Chromecast 及 Google TV 是 Google LLC 的商標。FlickWise 與 Google 並無關連，亦未獲其認可。Apple TV、AirPlay 及 Mac 是 Apple Inc. 的商標。Dolby、Dolby Vision 及 Dolby Digital 是 Dolby Laboratories 的商標。FlickWise 依 LGPL 使用 FFmpeg。",
     film_note="圖中的影片《長岸》是為 FlickWise 繪畫的示範片。",
 )
@@ -204,7 +204,7 @@ S["zh-Hans"] = dict(
          ("我的电视不在列表里，可以用吗？", "如果电视内置 Chromecast 或 Google TV，就可以。否则接上一台 Chromecast 或 Apple TV，任何有 HDMI 的电视都能用。"),
          ("在哪里可以下载？", "Mac App Store。欧盟以外的大部分国家和地区都有售，中国大陆暂未上架。")],
     get_h2="下载 FlickWise", get_sub="免费下载，一次购买解锁投屏和 AI 字幕。",
-    privacy="隐私政策", support="支持：au_howard@yahoo.com.hk",
+    privacy="隐私政策", support="支持：bomapphelp@gmail.com",
     trademarks="Chromecast 及 Google TV 是 Google LLC 的商标。FlickWise 与 Google 无关，也未获其认可。Apple TV、AirPlay 及 Mac 是 Apple Inc. 的商标。Dolby、Dolby Vision 及 Dolby Digital 是 Dolby Laboratories 的商标。FlickWise 依据 LGPL 使用 FFmpeg。",
     film_note="图中的影片《长岸》是为 FlickWise 绘制的示范片。",
 )
@@ -268,7 +268,7 @@ S["ja"] = dict(
          ("うちのテレビが一覧にありません。", "Chromecast内蔵やGoogle TVのテレビなら使えます。それ以外でも、ChromecastかApple TVをつなげば、HDMIのあるテレビで使えます。"),
          ("どこで入手できますか？", "Mac App Storeで、欧州連合（EU）以外のすべての国と地域で販売しています。")],
     get_h2="FlickWiseを入手", get_sub="無料でダウンロード。一度の購入でキャストとAI字幕が使えます。",
-    privacy="プライバシーポリシー", support="サポート：au_howard@yahoo.com.hk",
+    privacy="プライバシーポリシー", support="サポート：bomapphelp@gmail.com",
     trademarks="ChromecastとGoogle TVはGoogle LLCの商標です。FlickWiseはGoogleとは関係がなく、Googleの承認を受けたものではありません。Apple TV、AirPlay、MacはApple Inc.の商標です。Dolby、Dolby Vision、Dolby DigitalはDolby Laboratoriesの商標です。FlickWiseはLGPLのもとでFFmpegを使用しています。",
     film_note="画像の映像『ロング・コースト』はFlickWiseのために描いたものです。",
 )
@@ -332,7 +332,7 @@ S["ko"] = dict(
          ("우리 TV가 목록에 없어요.", "Chromecast 내장 TV나 Google TV라면 됩니다. 아니어도 Chromecast나 Apple TV를 연결하면 HDMI가 있는 모든 TV에서 쓸 수 있습니다."),
          ("어디서 받을 수 있나요?", "Mac App Store에서, 유럽 연합(EU)을 제외한 모든 국가와 지역에서 판매합니다.")],
     get_h2="FlickWise 받기", get_sub="무료 다운로드. 한 번 구입으로 캐스트와 AI 자막을 쓸 수 있습니다.",
-    privacy="개인정보 처리방침", support="지원: au_howard@yahoo.com.hk",
+    privacy="개인정보 처리방침", support="지원: bomapphelp@gmail.com",
     trademarks="Chromecast와 Google TV는 Google LLC의 상표입니다. FlickWise는 Google과 관련이 없으며 Google의 승인을 받지 않았습니다. Apple TV, AirPlay, Mac은 Apple Inc.의 상표입니다. Dolby, Dolby Vision, Dolby Digital은 Dolby Laboratories의 상표입니다. FlickWise는 LGPL에 따라 FFmpeg를 사용합니다.",
     film_note="이미지 속 영상 '롱 코스트'는 FlickWise를 위해 그린 것입니다.",
 )
@@ -396,7 +396,7 @@ S["es"] = dict(
          ("Mi televisor no está en la lista. ¿Funcionará?", "Si tiene Chromecast integrado o Google TV, sí. Si no, un Chromecast o un Apple TV conectado funciona con cualquier televisor con HDMI."),
          ("¿Dónde puedo conseguirlo?", "En el Mac App Store, en todos los países excepto los de la Unión Europea.")],
     get_h2="Consigue FlickWise", get_sub="Descarga gratis. Un solo pago desbloquea la transmisión y los subtítulos con IA.",
-    privacy="Política de privacidad", support="Soporte: au_howard@yahoo.com.hk",
+    privacy="Política de privacidad", support="Soporte: bomapphelp@gmail.com",
     trademarks="Chromecast y Google TV son marcas comerciales de Google LLC. FlickWise no está afiliada ni respaldada por Google. Apple TV, AirPlay y Mac son marcas comerciales de Apple Inc. Dolby, Dolby Vision y Dolby Digital son marcas comerciales de Dolby Laboratories. FlickWise usa FFmpeg bajo la licencia LGPL.",
     film_note="La película de las imágenes, La costa larga, se dibujó para FlickWise.",
 )
@@ -460,7 +460,7 @@ S["pt"] = dict(
          ("Minha TV não está na lista. Vai funcionar?", "Se ela tiver Chromecast integrado ou Google TV, sim. Se não, um Chromecast ou uma Apple TV conectados funcionam com qualquer TV com HDMI."),
          ("Onde posso baixar?", "Na Mac App Store, em todos os países, exceto os da União Europeia.")],
     get_h2="Baixe o FlickWise", get_sub="Download grátis. Um pagamento único libera a transmissão e as legendas com IA.",
-    privacy="Política de privacidade", support="Suporte: au_howard@yahoo.com.hk",
+    privacy="Política de privacidade", support="Suporte: bomapphelp@gmail.com",
     trademarks="Chromecast e Google TV são marcas registradas da Google LLC. O FlickWise não é afiliado nem endossado pelo Google. Apple TV, AirPlay e Mac são marcas registradas da Apple Inc. Dolby, Dolby Vision e Dolby Digital são marcas registradas da Dolby Laboratories. O FlickWise usa o FFmpeg sob a licença LGPL.",
     film_note="O filme das imagens, A costa longa, foi desenhado para o FlickWise.",
 )
