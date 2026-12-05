@@ -65,6 +65,7 @@ def page(code):
     v["formats"] = "".join(f"<li><b>{a}</b> {b}</li>" for a, b in t["formats"])
     v["sources"] = "".join(f'<li><span class="from">{a}</span>{ARROW}<span class="to">{b}</span></li>' for a, b in t["sources"])
     v["facts"] = "".join(f"<li>{f}</li>" for f in t["facts"])
+    v["step_rows"] = "".join(f'<li><span class="from">{a}</span>{ARROW}<span class="to">{b}</span></li>' for a, b in t["step_rows"])
     v["keys"] = "".join(f"<div><h3>{a}</h3><p>{b}</p></div>" for a, b in t["keys"])
     q = [f'<li class="done">{ICON_DONE}<span>{t["ep"].format(n=1)}</span><span class="t">{t["watched"]}</span></li>',
          f'<li class="done">{ICON_DONE}<span>{t["ep"].format(n=2)}</span><span class="t">{t["watched"]}</span></li>',

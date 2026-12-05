@@ -701,3 +701,55 @@ for _lang, _n in NEW142.items():
     _faq = list(_t["faq"])
     _faq.insert(4, _n["faq_own"])   # after "How long do AI subtitles take?" (same place in every language)
     _t["faq"] = _faq
+
+
+# ---- 1.4.3: "subtitles in step with your film" promoted from an AI-section fact to its own block under the top ----
+NEW143 = {
+    "en": dict(
+        step_h2="Subtitles in step with your film — free",
+        step_sub="Subtitles you download in FlickWise, with Get Subtitles, or chosen yourself from OpenSubtitles.com, are checked against the film’s dialogue and moved into step, scene by scene. Free, with no AI models to download.",
+        step_rows=[("A few seconds early or late", "Moved into step, scene by scene"),
+                   ("Made for another frame rate, drifting further as the film plays", "Fixed too"),
+                   ("Made for another cut of the film", "FlickWise tells you, or tries the next one")]),
+    "zh-Hant": dict(
+        step_h2="字幕對準你的電影，免費",
+        step_sub="在 FlickWise 下載的字幕，無論是「取得字幕」找到的，還是你自己在 OpenSubtitles.com 選的，都會與電影的對白比對，逐場對準時間。免費使用，不用下載 AI 模型。",
+        step_rows=[("早或遲了幾秒", "逐場對準時間"),
+                   ("為另一個影格速率製作，越播越不同步", "一樣修正"),
+                   ("屬於電影的另一個剪輯版本", "FlickWise 會告訴你，或改試下一個")]),
+    "zh-Hans": dict(
+        step_h2="字幕对准你的电影，免费",
+        step_sub="在 FlickWise 下载的字幕，无论是“获取字幕”找到的，还是你自己在 OpenSubtitles.com 选的，都会与电影的对白比对，逐场对准时间。免费使用，无需下载 AI 模型。",
+        step_rows=[("早或晚了几秒", "逐场对准时间"),
+                   ("为另一种帧率制作，越播越不同步", "一样修正"),
+                   ("属于电影的另一个剪辑版本", "FlickWise 会告诉你，或改试下一个")]),
+    "ja": dict(
+        step_h2="映画にぴったり合う字幕を、無料で",
+        step_sub="FlickWise でダウンロードした字幕は、「字幕を取得」で見つけたものも、OpenSubtitles.com で自分で選んだものも、映画のセリフと照合してシーンごとにタイミングを合わせます。無料で、AI モデルのダウンロードも不要です。",
+        step_rows=[("数秒早い・遅い", "シーンごとにタイミングを補正"),
+                   ("別のフレームレート用で、再生するほどずれていく", "これも補正"),
+                   ("映画の別バージョン用", "お知らせするか、次の候補を試します")]),
+    "ko": dict(
+        step_h2="영화에 맞춰지는 자막, 무료",
+        step_sub="FlickWise에서 다운로드한 자막은 자막 가져오기로 찾은 것이든 OpenSubtitles.com에서 직접 고른 것이든 영화 대사와 비교해 장면마다 타이밍을 맞춥니다. 무료이며 AI 모델을 다운로드할 필요도 없습니다.",
+        step_rows=[("몇 초 빠르거나 느림", "장면마다 타이밍 보정"),
+                   ("다른 프레임 속도용이라 볼수록 더 어긋남", "이것도 보정"),
+                   ("영화의 다른 편집본용", "알려 주거나 다음 자막을 시도")]),
+    "es": dict(
+        step_h2="Subtítulos sincronizados con tu película, gratis",
+        step_sub="Los subtítulos que descargas en FlickWise, con Obtener subtítulos o elegidos por ti en OpenSubtitles.com, se comparan con los diálogos de la película y se sincronizan escena por escena. Gratis, sin descargar modelos de IA.",
+        step_rows=[("Unos segundos adelantados o atrasados", "Sincronizados escena por escena"),
+                   ("Hechos para otra velocidad de fotogramas, cada vez más desfasados", "También se corrigen"),
+                   ("Hechos para otro montaje de la película", "FlickWise te avisa o prueba el siguiente")]),
+    "pt": dict(
+        step_h2="Legendas sincronizadas com o seu filme, grátis",
+        step_sub="As legendas que você baixa no FlickWise, com Obter Legendas ou escolhidas por você no OpenSubtitles.com, são comparadas com os diálogos do filme e sincronizadas cena a cena. Grátis, sem baixar modelos de IA.",
+        step_rows=[("Alguns segundos adiantadas ou atrasadas", "Sincronizadas cena a cena"),
+                   ("Feitas para outra taxa de quadros, cada vez mais fora de sincronia", "Também corrigidas"),
+                   ("Feitas para outra versão do filme", "O FlickWise avisa ou tenta a próxima")]),
+}
+for _lang, _n in NEW143.items():
+    _t = S[_lang]
+    _t.update(_n)
+    # The old AI-section fact says the same thing as the new block: taken out there.
+    _t["facts"] = [f for f in _t["facts"] if f != NEW14[_lang]["fact_new"]]
