@@ -786,3 +786,24 @@ for _lang, _n in NEW15.items():
     _t["facts"] = [_n["fact"]] + list(_t["facts"])
     _t["faq"] = _t["faq"][:3] + [_n["faq"]] + _t["faq"][3:]
 S["en"]["sources"] = [S["en"]["sources"][0], ("A film with English subtitles", "Your language, with English too if you like"), S["en"]["sources"][2]]
+
+
+# Search: the page title and description say what people look for. "about" is the description in the structured data too.
+SEO = {
+    "en": ("FlickWise – MKV player for Mac with AI subtitles, casts to your TV",
+           "Play MKV, 4K and HDR videos on your Mac or cast them to Chromecast, Apple TV and smart TVs. FlickWise finds subtitles, moves them into step, or makes them with AI in 12 languages."),
+    "zh-Hant": ("FlickWise – Mac 影片播放器，AI 中英字幕，MKV 投放到電視",
+           "在 Mac 上播放 MKV、4K、HDR 影片，或投放到 Chromecast、Apple TV 和智慧電視。FlickWise 會幫你找字幕、對準時間，或用 AI 製作 12 種語言的字幕，可中英對照。"),
+    "zh-Hans": ("FlickWise – Mac 视频播放器，AI 中英字幕，MKV 投屏到电视",
+           "在 Mac 上播放 MKV、4K、HDR 视频，或投屏到 Chromecast、Apple TV 和智能电视。FlickWise 会帮你找字幕、对准时间，或用 AI 制作 12 种语言的字幕，可中英对照。"),
+    "ja": ("FlickWise – AI字幕付きMac用MKVプレーヤー、テレビにもキャスト",
+           "MKV、4K、HDRのビデオをMacで再生、またはChromecast、Apple TV、スマートテレビにキャスト。字幕を探してタイミングを合わせ、なければAIが12言語で作成します。"),
+    "ko": ("FlickWise – AI 자막을 지원하는 Mac용 MKV 플레이어, TV로 캐스트",
+           "MKV, 4K, HDR 동영상을 Mac에서 재생하거나 Chromecast, Apple TV, 스마트 TV로 캐스트하세요. 자막을 찾아 타이밍을 맞추고, 없으면 AI가 12개 언어로 만들어 줍니다."),
+    "es": ("FlickWise – reproductor MKV para Mac con subtítulos con IA y envío a la TV",
+           "Reproduce videos MKV, 4K y HDR en tu Mac o envíalos a Chromecast, Apple TV y smart TV. FlickWise encuentra subtítulos, los sincroniza o los crea con IA en 12 idiomas."),
+    "pt": ("FlickWise – reprodutor MKV para Mac com legendas com IA e envio para a TV",
+           "Reproduza vídeos MKV, 4K e HDR no Mac ou envie para Chromecast, Apple TV e smart TV. O FlickWise encontra legendas, sincroniza ou cria com IA em 12 idiomas."),
+}
+for _lang, (_title, _desc) in SEO.items():
+    S[_lang]["title"], S[_lang]["desc"] = _title, _desc

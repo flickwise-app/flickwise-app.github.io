@@ -18,6 +18,8 @@ from strings import LANGS, S  # noqa: E402
 
 BASE = "https://flickwise-app.github.io/"
 STORE = "https://apps.apple.com/app/id6823795060"
+# The same page with a campaign, so App Store Connect counts downloads that came from this site. mt=12: Mac.
+STORE_LINK = "https://apps.apple.com/app/apple-store/id6823795060?pt=129578392&amp;ct=web_home&amp;mt=12"
 ICON_FILM = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7.5 5v14M16.5 5v14M3.5 9.5h4M3.5 14.5h4M16.5 9.5h4M16.5 14.5h4"/></svg>'
 ICON_DONE = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
 ICON_PLAY = '<svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>'
@@ -49,10 +51,18 @@ def page(code):
     links = "".join(
         f'<a href="{(up + S[c]["dir"]) or "./"}" lang="{c}" hreflang="{c}"{current if c == code else ""}>{S[c]["name"]}</a>'
         for c in LANGS)
+    v["canonical"] = BASE + t["dir"]
+    # In a script element "<" is the only character that could end it early.
+    v["ld"] = json.dumps({"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FlickWise",
+                          "description": t["desc"], "url": BASE + t["dir"], "inLanguage": code,
+                          "image": BASE + "img/icon.png", "screenshot": BASE + "img/window-ai.jpg",
+                          "applicationCategory": "MultimediaApplication", "operatingSystem": "macOS 14 or later",
+                          "installUrl": STORE, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}},
+                         ensure_ascii=False).replace("<", "\\u003c")
     v["langmenu"] = (f'<details class="langs"><summary aria-label="{t["lang_label"]}">'
                      '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>'
                      f'<span>{t["name"]}</span></summary><div class="lang-menu">{links}</div></details>')
-    v["badge"] = (f'<a class="store-badge" href="{STORE}" rel="noopener"><img src="{up}img/badges/mac-app-store-{t["badge"]}-black.svg" '
+    v["badge"] = (f'<a class="store-badge" href="{STORE_LINK}" rel="noopener"><img src="{up}img/badges/mac-app-store-{t["badge"]}-black.svg" '
                   f'alt="{t["badge_alt"]}" height="54"></a>')
     v["ai_button"] = ('          <button type="button" data-mode="ai" aria-pressed="false">' + t["track_ai"] + '</button>\n'
                       if t.get("ai_track", True) else "")
@@ -90,3 +100,12 @@ def page(code):
 if __name__ == "__main__":
     for c in LANGS:
         print(os.path.relpath(page(c), ROOT))
+    # For search engines: every page, with its other languages.
+    alt = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{BASE}{S[c]["dir"]}"/>' for c in LANGS)
+    alt += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}"/>'
+    urls = "".join(f'<url><loc>{BASE}{S[c]["dir"]}</loc>{alt}</url>\n' for c in LANGS)
+    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+                f'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n{urls}<url><loc>{BASE}privacy.html</loc></url>\n</urlset>\n')
+    with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
+        f.write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
