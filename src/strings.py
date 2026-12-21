@@ -786,3 +786,80 @@ for _lang, _n in NEW15.items():
     _t["facts"] = [_n["fact"]] + list(_t["facts"])
     _t["faq"] = _t["faq"][:3] + [_n["faq"]] + _t["faq"][3:]
 S["en"]["sources"] = [S["en"]["sources"][0], ("A film with English subtitles", "Your language, with English too if you like"), S["en"]["sources"][2]]
+
+# 1.6 features.
+# keys: three new blocks. subs/sound/picture: a sentence added to those blocks. disc: added to the DVD question.
+SHOW_16 = True
+NEW16 = {
+    "en": dict(
+        keys=[("Mini Player, and keys you choose", "Just the picture, in a small window that stays on top (<kbd>I</kbd>). Set your own keys, and skip by 5 to 90 seconds."),
+              ("Repeat, shuffle, frame by frame", "Repeat a video, the whole playlist or a part you mark. Save playlists by name and shuffle them. Step one frame with <kbd>.</kbd> and <kbd>,</kbd>."),
+              ("Siri, Spotlight and Shortcuts", "Continue your video, pause, skip or play it on a TV. On macOS 26 or later there’s a Control Center button too.")],
+        subs="Choose the font and colour too.", sound="A ten-band equalizer has presets such as Clearer Voices.",
+        picture="Adjust brightness, contrast and colour, or flip it left to right. Each video remembers its settings.",
+        network=("Home network", "a NAS, another computer or a DLNA media server"),
+        disc="Disc Contents shows the film, episodes and extras, and plays any of them."),
+    "zh-Hant": dict(
+        keys=[("迷你播放器，按鍵自選", "只留畫面，小視窗保持在最上層（<kbd>I</kbd>）。按鍵可以自選，每次快進或倒退 5 至 90 秒由你選。"),
+              ("重複、隨機、逐格播放", "重複播放一部影片、整個播放清單，或自行標記的一段。播放清單可以命名儲存，也可隨機排序。按 <kbd>.</kbd> 和 <kbd>,</kbd> 逐格前進或後退。"),
+              ("Siri、Spotlight 和「捷徑」", "繼續觀看、暫停、快進，或在電視播放。macOS 26 或以上，還可在控制中心加入按鈕。")],
+        subs="字款和顏色也可以自選。", sound="等化器有十個頻段，並附「人聲更清晰」等預設。",
+        picture="亦可調整亮度、對比和色彩，或左右翻轉。每部影片都會記住自己的設定。",
+        network=("家中網絡", "NAS、另一部電腦或 DLNA 媒體伺服器"),
+        disc="「光碟內容」會列出正片、集數和花絮，想看哪段就播哪段。"),
+    "zh-Hans": dict(
+        keys=[("迷你播放器，按键自选", "只留画面，小窗口保持在最上层（<kbd>I</kbd>）。按键可以自选，每次快进或后退 5 至 90 秒由你选。"),
+              ("重复、随机、逐帧播放", "重复播放一部视频、整个播放列表，或自行标记的一段。播放列表可以命名存储，也可随机排序。按 <kbd>.</kbd> 和 <kbd>,</kbd> 逐帧前进或后退。"),
+              ("Siri、聚焦和“快捷指令”", "继续观看、暂停、快进，或在电视上播放。macOS 26 或更高版本，还可在控制中心添加按钮。")],
+        subs="字体和颜色也可以自选。", sound="均衡器有十个频段，并附“人声更清晰”等预设。",
+        picture="还可调整亮度、对比度和色彩，或左右翻转。每部视频都会记住自己的设置。",
+        network=("家中网络", "NAS、另一台电脑或 DLNA 媒体服务器"),
+        disc="“光盘内容”会列出正片、剧集和花絮，想看哪段就播哪段。"),
+    "ja": dict(
+        keys=[("ミニプレーヤーと、好きなキー", "映像だけの小さなウインドウを常に手前に表示（<kbd>I</kbd>）。キーは自由に変更でき、スキップする秒数も5〜90秒から選べます。"),
+              ("リピート、シャッフル、コマ送り", "1本の動画、プレイリスト全体、または指定した部分だけをリピート再生。プレイリストは名前を付けて保存し、シャッフルもできます。<kbd>.</kbd> と <kbd>,</kbd> で1フレームずつ進む／戻る。"),
+              ("Siri、Spotlight、ショートカット", "続きの再生、一時停止、スキップ、テレビでの再生。macOS 26以降では、コントロールセンターにボタンも追加できます。")],
+        subs="フォントと色も選べます。", sound="10バンドのイコライザには「声をはっきり」などのプリセットがあります。",
+        picture="明るさ、コントラスト、色の調整や左右反転もでき、設定は動画ごとに記憶されます。",
+        network=("家のネットワーク", "NAS、ほかのコンピュータ、DLNAメディアサーバ"),
+        disc="「ディスクの内容」には本編、エピソード、特典映像が並び、好きなものを再生できます。"),
+    "ko": dict(
+        keys=[("미니 플레이어와 원하는 키", "화면만 담은 작은 윈도우가 항상 위에 표시됩니다(<kbd>I</kbd>). 키를 원하는 대로 바꾸고, 건너뛰기 간격도 5~90초 중에서 고를 수 있습니다."),
+              ("반복, 셔플, 한 프레임씩", "영상 하나, 전체 재생목록 또는 직접 표시한 구간을 반복 재생합니다. 재생목록을 이름을 붙여 저장하고 순서를 섞을 수 있습니다. <kbd>.</kbd> 키와 <kbd>,</kbd> 키로 한 프레임씩 이동합니다."),
+              ("Siri, Spotlight, 단축어", "이어서 보기, 일시정지, 건너뛰기, TV에서 재생. macOS 26 이상에서는 제어 센터 버튼도 추가할 수 있습니다.")],
+        subs="서체와 색상도 선택할 수 있습니다.", sound="10개 대역 이퀄라이저에는 ‘더 또렷한 음성’ 등의 프리셋이 있습니다.",
+        picture="밝기, 대비, 색상을 조정하거나 좌우로 뒤집을 수도 있고, 영상마다 설정을 기억합니다.",
+        network=("집 네트워크", "NAS, 다른 컴퓨터, DLNA 미디어 서버"),
+        disc="디스크 콘텐츠에서 본편, 에피소드, 부가 영상을 모두 보고 원하는 것을 재생할 수 있습니다."),
+    "es": dict(
+        keys=[("Minirreproductor y tus propias teclas", "Solo la imagen, en una ventana pequeña siempre visible (<kbd>I</kbd>). Elige tus propias teclas y salta de 5 a 90 segundos."),
+              ("Repetir, orden aleatorio, cuadro a cuadro", "Repite un video, toda la lista o solo la parte que marques. Guarda listas con nombre y ponlas en orden aleatorio. Avanza o retrocede un cuadro con <kbd>.</kbd> y <kbd>,</kbd>."),
+              ("Siri, Spotlight y Atajos", "Sigue viendo tu video, pausa, salta o pásalo a una TV. Con macOS 26 o posterior, también hay un botón para el Centro de control.")],
+        subs="Elige también la fuente y el color.", sound="El ecualizador de diez bandas tiene preajustes como Voces más claras.",
+        picture="Ajusta brillo, contraste y color, o voltéala de izquierda a derecha. Cada video recuerda sus ajustes.",
+        network=("Red de tu casa", "un NAS, otra computadora o un servidor multimedia DLNA"),
+        disc="Contenido del disco muestra la película, los episodios y los extras, y reproduce lo que quieras."),
+    "pt": dict(
+        keys=[("Mini Reprodutor e suas próprias teclas", "Só a imagem, em uma janela pequena sempre no topo (<kbd>I</kbd>). Escolha suas próprias teclas e pule de 5 a 90 segundos."),
+              ("Repetir, embaralhar, quadro a quadro", "Repita um vídeo, a lista inteira ou só o trecho que você marcar. Salve listas com nome e embaralhe a ordem. Avance ou volte um quadro com <kbd>.</kbd> e <kbd>,</kbd>."),
+              ("Siri, Spotlight e Atalhos", "Continue o vídeo, pause, pule ou passe para uma TV. No macOS 26 ou posterior, há também um botão para a Central de Controle.")],
+        subs="Escolha também a fonte e a cor.", sound="O equalizador de dez bandas tem predefinições como Vozes Mais Claras.",
+        picture="Ajuste brilho, contraste e cor, ou espelhe da esquerda para a direita. Cada vídeo lembra os seus ajustes.",
+        network=("Rede da casa", "um NAS, outro computador ou um servidor de mídia DLNA"),
+        disc="Conteúdo do Disco mostra o filme, os episódios e os extras, e reproduz o que você quiser."),
+}
+if SHOW_16:
+    for _lang, _n in NEW16.items():
+        _t = S[_lang]
+        _sep = "" if _lang in ("zh-Hant", "zh-Hans", "ja") else " "
+        _k = list(_t["keys"])
+        assert len(_k) == 9, _lang
+        for _i, _name in ((4, "subs"), (5, "sound"), (6, "picture")):
+            _k[_i] = (_k[_i][0], _k[_i][1] + _sep + _n[_name])
+        _t["keys"] = _k + _n["keys"]
+        _t["formats"] = list(_t["formats"]) + [_n["network"]]
+        _f = list(_t["faq"])
+        _d = [_i for _i, _q in enumerate(_f) if "DVD" in _q[0]]
+        assert len(_d) == 1, _lang
+        _f[_d[0]] = (_f[_d[0]][0], _f[_d[0]][1] + _sep + _n["disc"])
+        _t["faq"] = _f
