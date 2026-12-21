@@ -74,7 +74,7 @@ S["en"] = dict(
          ("How long do AI subtitles take?", "For a two-hour film with English subtitles, usually 15 to 25 minutes on a recent Mac. A film with no subtitles takes longer, because FlickWise listens to the dialogue first. You can keep watching while it works, and it shows how long is left."),
          ("Can I paste a YouTube link?", "No. FlickWise plays links to video files, such as .mp4, .mkv or .m3u8 on a website, a NAS or a cloud drive, not pages on video sites like YouTube."),
          ("My TV isn’t on the list. Will it work?", "If it has Chromecast built in or Google TV, yes. Otherwise a Chromecast or an Apple TV plugged into it works with any TV that has HDMI."),
-         ("Where can I get it?", "On the Mac App Store, in every country except those in the European Union.")],
+         ("Where can I get it?", "On the Mac App Store, in every country except mainland China and those in the European Union.")],
     get_h2="Get FlickWise", get_sub="Free to download. One purchase unlocks casting and AI subtitles.",
     privacy="Privacy Policy", support="Support: bomapphelp@gmail.com",
     trademarks="Chromecast and Google TV are trademarks of Google LLC. FlickWise is not affiliated with or endorsed by Google. Apple TV, AirPlay and Mac are trademarks of Apple Inc. Dolby, Dolby Vision and Dolby Digital are trademarks of Dolby Laboratories. FlickWise uses FFmpeg under the LGPL.",
@@ -138,7 +138,7 @@ S["zh-Hant"] = dict(
          ("FlickWise 有中文介面嗎？", "有。介面會跟你 Mac 的語言，顯示繁體或簡體中文。AI 字幕可以中文加英文，亦可以只要中文。"),
          ("可以貼上 YouTube 連結嗎？", "不可以。FlickWise 播放的是影片檔連結，例如網站、NAS 或雲端硬碟上的 .mp4、.mkv、.m3u8，而不是 YouTube 這類影片網站的網頁。"),
          ("我的電視不在列表上，可以用嗎？", "如果電視內置 Chromecast 或 Google TV，就可以。否則接上一部 Chromecast 或 Apple TV，任何有 HDMI 的電視都可以用。"),
-         ("在哪裡可以下載？", "Mac App Store，歐盟以外的所有國家及地區都有售。")],
+         ("在哪裡可以下載？", "Mac App Store，除中國內地及歐盟外，所有國家及地區都可下載。")],
     get_h2="下載 FlickWise", get_sub="免費下載，一次購買解鎖投放和 AI 字幕。",
     privacy="私隱政策", support="支援：bomapphelp@gmail.com",
     trademarks="Chromecast 及 Google TV 是 Google LLC 的商標。FlickWise 與 Google 並無關連，亦未獲其認可。Apple TV、AirPlay 及 Mac 是 Apple Inc. 的商標。Dolby、Dolby Vision 及 Dolby Digital 是 Dolby Laboratories 的商標。FlickWise 依 LGPL 使用 FFmpeg。",
@@ -266,7 +266,7 @@ S["ja"] = dict(
          ("FlickWiseは日本語表示に対応していますか？", "はい。Macの言語が日本語なら、アプリの画面も日本語で表示されます。AI字幕は日本語のみ、または日本語と英語で作れます（ベータ版）。"),
          ("YouTubeのリンクは使えますか？", "いいえ。FlickWiseが再生できるのは、ウェブサイト、NAS、クラウドドライブ上の.mp4、.mkv、.m3u8などのビデオファイルへのリンクです。YouTubeのような動画サイトのページは再生できません。"),
          ("うちのテレビが一覧にありません。", "Chromecast内蔵やGoogle TVのテレビなら使えます。それ以外でも、ChromecastかApple TVをつなげば、HDMIのあるテレビで使えます。"),
-         ("どこで入手できますか？", "Mac App Storeで、欧州連合（EU）以外のすべての国と地域で販売しています。")],
+         ("どこで入手できますか？", "Mac App Storeで、中国本土と欧州連合（EU）を除くすべての国と地域で入手できます。")],
     get_h2="FlickWiseを入手", get_sub="無料でダウンロード。一度の購入でキャストとAI字幕が使えます。",
     privacy="プライバシーポリシー", support="サポート：bomapphelp@gmail.com",
     trademarks="ChromecastとGoogle TVはGoogle LLCの商標です。FlickWiseはGoogleとは関係がなく、Googleの承認を受けたものではありません。Apple TV、AirPlay、MacはApple Inc.の商標です。Dolby、Dolby Vision、Dolby DigitalはDolby Laboratoriesの商標です。FlickWiseはLGPLのもとでFFmpegを使用しています。",
@@ -330,7 +330,7 @@ S["ko"] = dict(
          ("FlickWise는 한국어 화면을 지원하나요?", "네. Mac의 언어가 한국어라면 앱 화면도 한국어로 표시됩니다. AI 자막은 한국어만, 또는 한국어와 영어로 만들 수 있습니다(베타)."),
          ("YouTube 링크를 붙여 넣을 수 있나요?", "아니요. FlickWise는 웹사이트, NAS, 클라우드 드라이브에 있는 .mp4, .mkv, .m3u8 같은 동영상 파일 링크를 재생합니다. YouTube 같은 동영상 사이트의 페이지는 재생할 수 없습니다."),
          ("우리 TV가 목록에 없어요.", "Chromecast 내장 TV나 Google TV라면 됩니다. 아니어도 Chromecast나 Apple TV를 연결하면 HDMI가 있는 모든 TV에서 쓸 수 있습니다."),
-         ("어디서 받을 수 있나요?", "Mac App Store에서, 유럽 연합(EU)을 제외한 모든 국가와 지역에서 판매합니다.")],
+         ("어디서 받을 수 있나요?", "Mac App Store에서, 중국 본토와 유럽 연합(EU)을 제외한 모든 국가와 지역에서 받을 수 있습니다.")],
     get_h2="FlickWise 받기", get_sub="무료 다운로드. 한 번 구입으로 캐스트와 AI 자막을 쓸 수 있습니다.",
     privacy="개인정보 처리방침", support="지원: bomapphelp@gmail.com",
     trademarks="Chromecast와 Google TV는 Google LLC의 상표입니다. FlickWise는 Google과 관련이 없으며 Google의 승인을 받지 않았습니다. Apple TV, AirPlay, Mac은 Apple Inc.의 상표입니다. Dolby, Dolby Vision, Dolby Digital은 Dolby Laboratories의 상표입니다. FlickWise는 LGPL에 따라 FFmpeg를 사용합니다.",
@@ -394,7 +394,7 @@ S["es"] = dict(
          ("¿FlickWise está en español?", "Sí. Si tu Mac está en español, la app también. Los subtítulos con IA pueden ser solo en español, o en español e inglés."),
          ("¿Puedo pegar un enlace de YouTube?", "No. FlickWise reproduce enlaces a archivos de video, como .mp4, .mkv o .m3u8 en un sitio web, un NAS o una nube, no páginas de sitios de video como YouTube."),
          ("Mi televisor no está en la lista. ¿Funcionará?", "Si tiene Chromecast integrado o Google TV, sí. Si no, un Chromecast o un Apple TV conectado funciona con cualquier televisor con HDMI."),
-         ("¿Dónde puedo conseguirlo?", "En el Mac App Store, en todos los países excepto los de la Unión Europea.")],
+         ("¿Dónde puedo conseguirlo?", "En el Mac App Store, en todos los países excepto China continental y los de la Unión Europea.")],
     get_h2="Consigue FlickWise", get_sub="Descarga gratis. Un solo pago desbloquea la transmisión y los subtítulos con IA.",
     privacy="Política de privacidad", support="Soporte: bomapphelp@gmail.com",
     trademarks="Chromecast y Google TV son marcas comerciales de Google LLC. FlickWise no está afiliada ni respaldada por Google. Apple TV, AirPlay y Mac son marcas comerciales de Apple Inc. Dolby, Dolby Vision y Dolby Digital son marcas comerciales de Dolby Laboratories. FlickWise usa FFmpeg bajo la licencia LGPL.",
@@ -458,7 +458,7 @@ S["pt"] = dict(
          ("O FlickWise está em português?", "Sim. Se o seu Mac está em português, o app também. As legendas com IA podem ser só em português, ou em português e inglês."),
          ("Posso colar um link do YouTube?", "Não. O FlickWise reproduz links para arquivos de vídeo, como .mp4, .mkv ou .m3u8 num site, num NAS ou na nuvem, e não páginas de sites de vídeo como o YouTube."),
          ("Minha TV não está na lista. Vai funcionar?", "Se ela tiver Chromecast integrado ou Google TV, sim. Se não, um Chromecast ou uma Apple TV conectados funcionam com qualquer TV com HDMI."),
-         ("Onde posso baixar?", "Na Mac App Store, em todos os países, exceto os da União Europeia.")],
+         ("Onde posso baixar?", "Na Mac App Store, em todos os países, exceto a China continental e os da União Europeia.")],
     get_h2="Baixe o FlickWise", get_sub="Download grátis. Um pagamento único libera a transmissão e as legendas com IA.",
     privacy="Política de privacidade", support="Suporte: bomapphelp@gmail.com",
     trademarks="Chromecast e Google TV são marcas registradas da Google LLC. O FlickWise não é afiliado nem endossado pelo Google. Apple TV, AirPlay e Mac são marcas registradas da Apple Inc. Dolby, Dolby Vision e Dolby Digital são marcas registradas da Dolby Laboratories. O FlickWise usa o FFmpeg sob a licença LGPL.",
@@ -753,3 +753,36 @@ for _lang, _n in NEW143.items():
     _t.update(_n)
     # The old AI-section fact says the same thing as the new block: taken out there.
     _t["facts"] = [f for f in _t["facts"] if f != NEW14[_lang]["fact_new"]]
+
+
+# 1.5: AI subtitles in 12 languages, films in several languages. Words from the approved App Store text.
+# "fact" goes first in the AI section's list, "sources_en" replaces the row that named only the older languages,
+# "faq" goes before "How long do AI subtitles take?".
+NEW15 = {
+    "en": dict(
+        fact="AI subtitles in 12 languages: Chinese (Traditional or Simplified), Spanish, Portuguese, French, German and English, plus Japanese, Korean, Arabic, Thai, Indonesian and Hindi in Beta.",
+        faq=("Which languages does it work with?", "AI subtitles can be in Chinese (Traditional or Simplified), Spanish, Portuguese, French, German and English, plus Japanese, Korean, Arabic, Thai, Indonesian and Hindi in Beta. The film can be in almost any language. If people speak several languages in it, each one is recognised as it is spoken. Hindi needs an extra download the first time: 1.1 GB for Hindi films, 2.5 GB for Hindi subtitles.")),
+    "zh-Hant": dict(
+        fact="AI 字幕支援 12 種語言：中文（繁體或簡體）、西班牙文、葡萄牙文、法文、德文、英文，以及 Beta 版的日文、韓文、阿拉伯文、泰文、印尼文和印地文。",
+        faq=("支援哪些語言？", "AI 字幕可以是中文（繁體或簡體）、西班牙文、葡萄牙文、法文、德文、英文，以及 Beta 版的日文、韓文、阿拉伯文、泰文、印尼文和印地文。幾乎任何語言的電影都可以；片中說多種語言時，會逐段辨認正在說的語言。首次使用印地文時需要額外下載：印地語影片 1.1 GB，印地文字幕 2.5 GB。")),
+    "zh-Hans": dict(
+        fact="AI 字幕支持 12 种语言：中文（简体或繁体）、西班牙语、葡萄牙语、法语、德语、英语，以及 Beta 版的日语、韩语、阿拉伯语、泰语、印尼语和印地语。",
+        faq=("支持哪些语言？", "AI 字幕可以是中文（简体或繁体）、西班牙语、葡萄牙语、法语、德语、英语，以及 Beta 版的日语、韩语、阿拉伯语、泰语、印尼语和印地语。几乎任何语言的电影都可以；片中说多种语言时，会逐段识别正在说的语言。首次使用印地语时需要额外下载：印地语影片 1.1 GB，印地语字幕 2.5 GB。")),
+    "ja": dict(
+        fact="AI字幕は12言語に対応：中国語（繁体字・簡体字）、スペイン語、ポルトガル語、フランス語、ドイツ語、英語、ベータ版の日本語、韓国語、アラビア語、タイ語、インドネシア語、ヒンディー語。",
+        faq=("どの言語に対応していますか？", "AI字幕は中国語（繁体字・簡体字）、スペイン語、ポルトガル語、フランス語、ドイツ語、英語と、ベータ版の日本語、韓国語、アラビア語、タイ語、インドネシア語、ヒンディー語で作成できます。映画の言語はほとんど何でもかまいません。複数の言語が話される映画では、話されている言語をその都度聞き分けます。ヒンディー語は初回に追加のダウンロードが必要です（ヒンディー語の映画は1.1 GB、ヒンディー語の字幕は2.5 GB）。")),
+    "ko": dict(
+        fact="AI 자막은 12개 언어 지원: 중국어(번체·간체), 스페인어, 포르투갈어, 프랑스어, 독일어, 영어, 그리고 베타 버전의 일본어, 한국어, 아랍어, 태국어, 인도네시아어, 힌디어.",
+        faq=("어떤 언어를 지원하나요?", "AI 자막은 중국어(번체·간체), 스페인어, 포르투갈어, 프랑스어, 독일어, 영어와 베타 버전의 일본어, 한국어, 아랍어, 태국어, 인도네시아어, 힌디어로 만들 수 있습니다. 영화는 거의 모든 언어가 가능합니다. 여러 언어가 나오는 영화에서는 말하는 언어를 그때그때 인식합니다. 힌디어는 처음 사용할 때 추가 다운로드가 필요합니다(힌디어 영화 1.1 GB, 힌디어 자막 2.5 GB).")),
+    "es": dict(
+        fact="Subtítulos con IA en 12 idiomas: chino (tradicional o simplificado), español, portugués, francés, alemán e inglés, y en Beta japonés, coreano, árabe, tailandés, indonesio e hindi.",
+        faq=("¿Con qué idiomas funciona?", "Los subtítulos con IA pueden ser en chino (tradicional o simplificado), español, portugués, francés, alemán e inglés, y en Beta en japonés, coreano, árabe, tailandés, indonesio e hindi. La película puede estar en casi cualquier idioma. Si en ella se hablan varios, se reconoce cada uno cuando se habla. El hindi necesita una descarga adicional la primera vez: 1,1 GB para películas en hindi y 2,5 GB para subtítulos en hindi.")),
+    "pt": dict(
+        fact="Legendas com IA em 12 idiomas: chinês (tradicional ou simplificado), espanhol, português, francês, alemão e inglês, e em Beta japonês, coreano, árabe, tailandês, indonésio e hindi.",
+        faq=("Com quais idiomas ele funciona?", "As legendas com IA podem ser em chinês (tradicional ou simplificado), espanhol, português, francês, alemão e inglês, e em Beta em japonês, coreano, árabe, tailandês, indonésio e hindi. O filme pode estar em quase qualquer idioma. Se nele se falam vários, cada um é reconhecido quando é falado. O hindi precisa de um download extra na primeira vez: 1,1 GB para filmes em hindi e 2,5 GB para legendas em hindi.")),
+}
+for _lang, _n in NEW15.items():
+    _t = S[_lang]
+    _t["facts"] = [_n["fact"]] + list(_t["facts"])
+    _t["faq"] = _t["faq"][:3] + [_n["faq"]] + _t["faq"][3:]
+S["en"]["sources"] = [S["en"]["sources"][0], ("A film with English subtitles", "Your language, with English too if you like"), S["en"]["sources"][2]]
